@@ -1,0 +1,834 @@
+- generic [ref=e2]:
+  - region
+  - generic [ref=e3]:
+    - link "Skip to content" [ref=e4] [cursor=pointer]:
+      - /url: "#start-of-content"
+    - banner [ref=e6]:
+      - heading "Navigation Menu" [level=2] [ref=e7]
+      - generic [ref=e8]:
+        - link "Homepage" [ref=e10] [cursor=pointer]:
+          - /url: /
+          - img [ref=e11]
+        - generic [ref=e13]:
+          - navigation "Global" [ref=e16]:
+            - list [ref=e17]:
+              - listitem [ref=e18]:
+                - button "Platform" [ref=e20] [cursor=pointer]:
+                  - text: Platform
+                  - img [ref=e21]
+              - listitem [ref=e23]:
+                - button "Solutions" [ref=e25] [cursor=pointer]:
+                  - text: Solutions
+                  - img [ref=e26]
+              - listitem [ref=e28]:
+                - button "Resources" [ref=e30] [cursor=pointer]:
+                  - text: Resources
+                  - img [ref=e31]
+              - listitem [ref=e33]:
+                - button "Open Source" [ref=e35] [cursor=pointer]:
+                  - text: Open Source
+                  - img [ref=e36]
+              - listitem [ref=e38]:
+                - button "Enterprise" [ref=e40] [cursor=pointer]:
+                  - text: Enterprise
+                  - img [ref=e41]
+              - listitem [ref=e43]:
+                - link "Pricing" [ref=e44] [cursor=pointer]:
+                  - /url: https://github.com/pricing
+                  - generic [ref=e45]: Pricing
+          - generic [ref=e46]:
+            - button "Search or jump to…" [ref=e49] [cursor=pointer]:
+              - img [ref=e51]
+            - link "Sign in" [ref=e54] [cursor=pointer]:
+              - /url: /login?return_to=https%3A%2F%2Fgithub.com%2Fdaminow%2Fdaminow
+            - link "Sign up" [ref=e55] [cursor=pointer]:
+              - /url: /signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E&source=header-repo&source_repo=daminow%2Fdaminow
+            - button "Appearance settings" [ref=e58] [cursor=pointer]:
+              - img
+  - main [ref=e62]:
+    - generic [ref=e63]:
+      - generic [ref=e64]:
+        - generic [ref=e66]:
+          - img [ref=e67]
+          - link "daminow" [ref=e70] [cursor=pointer]:
+            - /url: /daminow
+          - generic [ref=e71]: /
+          - strong [ref=e72]:
+            - link "daminow" [ref=e73] [cursor=pointer]:
+              - /url: /daminow/daminow
+          - generic [ref=e74]: Public
+        - generic [ref=e75]:
+          - list:
+            - listitem [ref=e76]:
+              - link "You must be signed in to change notification settings" [ref=e77] [cursor=pointer]:
+                - /url: /login?return_to=%2Fdaminow%2Fdaminow
+                - img [ref=e78]
+                - text: Notifications
+            - listitem [ref=e80]:
+              - link "Fork 0" [ref=e81] [cursor=pointer]:
+                - /url: /login?return_to=%2Fdaminow%2Fdaminow
+                - img [ref=e82]
+                - text: Fork
+                - generic "0" [ref=e84]
+            - listitem [ref=e85]:
+              - link "You must be signed in to star a repository" [ref=e87] [cursor=pointer]:
+                - /url: /login?return_to=%2Fdaminow%2Fdaminow
+                - img [ref=e88]
+                - text: Star
+                - generic "0 users starred this repository" [ref=e90]: "0"
+      - navigation "Repository" [ref=e91]:
+        - list [ref=e92]:
+          - listitem [ref=e93]:
+            - link "Code" [ref=e94] [cursor=pointer]:
+              - /url: /daminow/daminow
+              - img [ref=e95]
+              - generic [ref=e97]: Code
+          - listitem [ref=e98]:
+            - link "Issues" [ref=e99] [cursor=pointer]:
+              - /url: /daminow/daminow/issues
+              - img [ref=e100]
+              - generic [ref=e103]: Issues
+          - listitem [ref=e104]:
+            - link "Pull requests" [ref=e105] [cursor=pointer]:
+              - /url: /daminow/daminow/pulls
+              - img [ref=e106]
+              - generic [ref=e108]: Pull requests
+          - listitem [ref=e109]:
+            - link "Actions" [ref=e110] [cursor=pointer]:
+              - /url: /daminow/daminow/actions
+              - img [ref=e111]
+              - generic [ref=e113]: Actions
+          - listitem [ref=e114]:
+            - link "Projects" [ref=e115] [cursor=pointer]:
+              - /url: /daminow/daminow/projects
+              - img [ref=e116]
+              - generic [ref=e118]: Projects
+          - listitem [ref=e119]:
+            - link "Security and quality" [ref=e120] [cursor=pointer]:
+              - /url: /daminow/daminow/security
+              - img [ref=e121]
+              - generic [ref=e123]: Security and quality
+          - listitem [ref=e124]:
+            - link "Insights" [ref=e125] [cursor=pointer]:
+              - /url: /daminow/daminow/pulse
+              - img [ref=e126]
+              - generic [ref=e128]: Insights
+    - generic [ref=e141]:
+      - heading "daminow/daminow" [level=1] [ref=e143]
+      - generic [ref=e144]:
+        - generic [ref=e147]:
+          - generic [ref=e148]:
+            - generic [ref=e149]:
+              - button "main branch" [ref=e151] [cursor=pointer]:
+                - generic [ref=e152]:
+                  - generic [ref=e154]:
+                    - img [ref=e156]
+                    - generic [ref=e159]: main
+                  - generic:
+                    - img
+              - generic [ref=e160]:
+                - link "1 Branch" [ref=e161] [cursor=pointer]:
+                  - /url: /daminow/daminow/branches
+                  - generic [ref=e162]:
+                    - generic:
+                      - img
+                    - generic [ref=e164]:
+                      - strong [ref=e165]: "1"
+                      - text: Branch
+                - link "0 Tags" [ref=e166] [cursor=pointer]:
+                  - /url: /daminow/daminow/tags
+                  - generic [ref=e167]:
+                    - generic:
+                      - img
+                    - generic [ref=e169]:
+                      - strong [ref=e170]: "0"
+                      - text: Tags
+            - generic [ref=e171]:
+              - generic [ref=e175]:
+                - img [ref=e177]
+                - combobox "Go to file" [ref=e179]
+              - button "Code" [ref=e180] [cursor=pointer]:
+                - generic [ref=e181]:
+                  - generic:
+                    - img
+                  - generic [ref=e182]: Code
+                  - generic:
+                    - img
+          - generic [ref=e183]:
+            - generic [ref=e184]:
+              - heading "Folders and files" [level=2] [ref=e185]
+              - table "Folders and files" [ref=e186]:
+                - rowgroup:
+                  - row "Name Last commit message Last commit date":
+                    - columnheader "Name"
+                    - columnheader "Last commit message":
+                      - generic "Last commit message"
+                    - columnheader "Last commit date":
+                      - generic "Last commit date"
+                - rowgroup [ref=e187]:
+                  - 'row "Latest commit daminow claude commits by daminow and commits by claude Redesign GitHub profile: animated SVG header, rich project cards, act… Open commit details Commit a23fafa · Apr 12, 20262 minutes ago History 3 Commits" [ref=e188]':
+                    - 'cell "Latest commit daminow claude commits by daminow and commits by claude Redesign GitHub profile: animated SVG header, rich project cards, act… Open commit details Commit a23fafa · Apr 12, 20262 minutes ago History 3 Commits" [ref=e189]':
+                      - generic [ref=e190]:
+                        - heading "Latest commit" [level=2] [ref=e191]
+                        - generic [ref=e192]:
+                          - generic [ref=e193]:
+                            - generic [ref=e195]:
+                              - img "daminow" [ref=e196]
+                              - img "claude" [ref=e197]
+                            - link "commits by daminow" [ref=e199] [cursor=pointer]:
+                              - /url: /daminow/daminow/commits?author=daminow
+                              - text: daminow
+                            - generic [ref=e200]: and
+                            - link "commits by claude" [ref=e202] [cursor=pointer]:
+                              - /url: /daminow/daminow/commits?author=claude
+                              - text: claude
+                          - generic [ref=e203]:
+                            - 'link "Redesign GitHub profile: animated SVG header, rich project cards, act…" [ref=e206] [cursor=pointer]':
+                              - /url: /daminow/daminow/commit/a23fafad18a7dd3f14c5ea33479204a46282c334
+                            - button "Open commit details" [ref=e207] [cursor=pointer]:
+                              - img [ref=e208]
+                        - generic [ref=e210]:
+                          - generic [ref=e212]:
+                            - link "Commit a23fafa" [ref=e213] [cursor=pointer]:
+                              - /url: /daminow/daminow/commit/a23fafad18a7dd3f14c5ea33479204a46282c334
+                              - text: a23fafa
+                            - text: ·
+                            - generic "Apr 12, 2026, 3:52 PM GMT+3" [ref=e214]: Apr 12, 20262 minutes ago
+                          - generic [ref=e215]:
+                            - heading "History" [level=2] [ref=e216]
+                            - link "3 Commits" [ref=e217] [cursor=pointer]:
+                              - /url: /daminow/daminow/commits/main/
+                              - generic [ref=e218]:
+                                - generic:
+                                  - img
+                                - generic [ref=e219]: 3 Commits
+                  - 'row "README.md, (File) Redesign GitHub profile: animated SVG header, rich project cards, act… Apr 12, 20262 minutes ago" [ref=e220]':
+                    - cell "README.md, (File)" [ref=e221]:
+                      - generic [ref=e222]:
+                        - img [ref=e223]
+                        - link "README.md, (File)" [ref=e228] [cursor=pointer]:
+                          - /url: /daminow/daminow/blob/main/README.md
+                          - text: README.md
+                    - 'cell "Redesign GitHub profile: animated SVG header, rich project cards, act…" [ref=e229]':
+                      - 'link "Redesign GitHub profile: animated SVG header, rich project cards, act…" [ref=e232] [cursor=pointer]':
+                        - /url: /daminow/daminow/commit/a23fafad18a7dd3f14c5ea33479204a46282c334
+                    - cell "Apr 12, 20262 minutes ago" [ref=e233]:
+                      - generic [ref=e234]: Apr 12, 20262 minutes ago
+                  - 'row "divider.svg, (File) Redesign GitHub profile: animated SVG header, rich project cards, act… Apr 12, 20262 minutes ago" [ref=e235]':
+                    - cell "divider.svg, (File)" [ref=e236]:
+                      - generic [ref=e237]:
+                        - img [ref=e238]
+                        - link "divider.svg, (File)" [ref=e243] [cursor=pointer]:
+                          - /url: /daminow/daminow/blob/main/divider.svg
+                          - text: divider.svg
+                    - 'cell "Redesign GitHub profile: animated SVG header, rich project cards, act…" [ref=e244]':
+                      - 'link "Redesign GitHub profile: animated SVG header, rich project cards, act…" [ref=e247] [cursor=pointer]':
+                        - /url: /daminow/daminow/commit/a23fafad18a7dd3f14c5ea33479204a46282c334
+                    - cell "Apr 12, 20262 minutes ago" [ref=e248]:
+                      - generic [ref=e249]: Apr 12, 20262 minutes ago
+                  - 'row "header.svg, (File) Redesign GitHub profile: animated SVG header, rich project cards, act… Apr 12, 20262 minutes ago" [ref=e250]':
+                    - cell "header.svg, (File)" [ref=e251]:
+                      - generic [ref=e252]:
+                        - img [ref=e253]
+                        - link "header.svg, (File)" [ref=e258] [cursor=pointer]:
+                          - /url: /daminow/daminow/blob/main/header.svg
+                          - text: header.svg
+                    - 'cell "Redesign GitHub profile: animated SVG header, rich project cards, act…" [ref=e259]':
+                      - 'link "Redesign GitHub profile: animated SVG header, rich project cards, act…" [ref=e262] [cursor=pointer]':
+                        - /url: /daminow/daminow/commit/a23fafad18a7dd3f14c5ea33479204a46282c334
+                    - cell "Apr 12, 20262 minutes ago" [ref=e263]:
+                      - generic [ref=e264]: Apr 12, 20262 minutes ago
+            - generic [ref=e266]:
+              - generic [ref=e267]:
+                - heading "Repository files navigation" [level=2] [ref=e268]
+                - navigation "Repository files" [ref=e269]:
+                  - list [ref=e270]:
+                    - listitem [ref=e271]:
+                      - link "README" [ref=e272] [cursor=pointer]:
+                        - /url: "#"
+                        - img [ref=e274]
+                        - generic [ref=e276]: README
+                - button "Outline" [ref=e277] [cursor=pointer]:
+                  - img [ref=e278]
+              - article [ref=e281]:
+                - paragraph [ref=e282]:
+                  - link "Timur Daminov — Full-Stack Developer" [ref=e283] [cursor=pointer]:
+                    - /url: /daminow/daminow/blob/main/header.svg
+                    - img "Timur Daminov — Full-Stack Developer" [ref=e284]
+                - paragraph [ref=e285]:
+                  - link "Website" [ref=e286] [cursor=pointer]:
+                    - /url: https://daminov.net
+                    - img "Website" [ref=e287]
+                  - link "Telegram" [ref=e288] [cursor=pointer]:
+                    - /url: https://t.me/tim_daminov
+                    - img "Telegram" [ref=e289]
+                  - link "LinkedIn" [ref=e290] [cursor=pointer]:
+                    - /url: https://linkedin.com/in/daminow
+                    - img "LinkedIn" [ref=e291]
+                  - link "Email" [ref=e292] [cursor=pointer]:
+                    - /url: mailto:t@daminov.net
+                    - img "Email" [ref=e293]
+                - paragraph [ref=e294]:
+                  - link "Typing SVG" [ref=e295] [cursor=pointer]:
+                    - /url: https://camo.githubusercontent.com/1b0003b85fa39d1b7cad37a3135c1b9a625aa13deac5ea001b72f32f316213fe/68747470733a2f2f726561646d652d747970696e672d7376672e64656d6f6c61622e636f6d3f666f6e743d466972612b436f6465267765696768743d3530302673697a653d32322670617573653d3130303026636f6c6f723d4332413446462663656e7465723d74727565267643656e7465723d747275652672616e646f6d3d66616c73652677696474683d363030266c696e65733d46756c6c2d537461636b2b446576656c6f7065722b2537432b372532422b59656172733b4275696c64696e672b5765622b2543322542372b41492b2543322542372b426f74732b2543322542372b506c6174666f726d733b34302532422b50726f6a656374732b44656c6976657265643b52656163742b2543322542372b4e6f64652e6a732b2543322542372b507974686f6e2b2543322542372b476f
+                    - img "Typing SVG" [ref=e296]
+                - generic [ref=e297]:
+                  - heading "About" [level=2] [ref=e298]
+                  - 'link "Permalink: About" [ref=e299] [cursor=pointer]':
+                    - /url: "#about"
+                    - img [ref=e300]
+                - paragraph [ref=e302]:
+                  - text: I build end-to-end web products — from interface and motion to backend logic, integrations, and launch. Over
+                  - strong [ref=e303]: 7 years
+                  - text: and
+                  - strong [ref=e304]: 40+ projects
+                  - text: ", I've shipped everything from landing pages to complex SaaS platforms."
+                - paragraph [ref=e305]:
+                  - text: "What sets me apart: I integrate"
+                  - strong [ref=e306]: AI into products
+                  - text: (Claude, GPT, Gemini via API), build
+                  - strong [ref=e307]: Telegram bots with payments and CRM
+                  - text: ", and deliver"
+                  - strong [ref=e308]: full-stack platforms
+                  - text: with clean code and fast performance.
+                - paragraph [ref=e309]:
+                  - link [ref=e310] [cursor=pointer]:
+                    - /url: /daminow/daminow/blob/main/divider.svg
+                - generic [ref=e311]:
+                  - heading "What I Do" [level=2] [ref=e312]
+                  - 'link "Permalink: What I Do" [ref=e313] [cursor=pointer]':
+                    - /url: "#what-i-do"
+                    - img [ref=e314]
+                - table [ref=e317]:
+                  - rowgroup [ref=e318]:
+                    - 'row "Web Platforms Permalink: Web Platforms Websites, online stores, dashboards, landing pages. Responsive interfaces that look sharp and perform fast on any device. React Next.js TypeScript Three.js AI Integration Permalink: AI Integration Embedding language models into business workflows. Smart assistants, content generation, and AI-powered interfaces via API. Claude OpenAI Gemini Python Telegram Bots Permalink: Telegram Bots Bots with built-in payments (Telegram Pay, Stripe, YooKassa), CRM integration, notifications, and FSM logic. aiogram Stripe Redis Webhook" [ref=e319]':
+                      - 'cell "Web Platforms Permalink: Web Platforms Websites, online stores, dashboards, landing pages. Responsive interfaces that look sharp and perform fast on any device. React Next.js TypeScript Three.js" [ref=e320]':
+                        - generic [ref=e321]:
+                          - heading "Web Platforms" [level=3] [ref=e322]
+                          - 'link "Permalink: Web Platforms" [ref=e323] [cursor=pointer]':
+                            - /url: "#web-platforms"
+                            - img [ref=e324]
+                        - paragraph [ref=e326]: Websites, online stores, dashboards, landing pages. Responsive interfaces that look sharp and perform fast on any device.
+                        - paragraph [ref=e327]:
+                          - link "React" [ref=e328] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/a4aa636cc3fc034235cb0bd04c766537553db300a0f5f8017f7f54c9c0d4e02c/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f52656163742d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d7265616374266c6f676f436f6c6f723d633261346666
+                            - img "React" [ref=e329]
+                          - link "Next.js" [ref=e330] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/9ca3440e8790d9ff0b8a7bee65fb49cc5ba52517cbe2888584e624f5e2170bb5/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4e6578742e6a732d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d6e657874646f746a73266c6f676f436f6c6f723d633261346666
+                            - img "Next.js" [ref=e331]
+                          - link "TypeScript" [ref=e332] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/141152c4767934eedc88d5eaec966df79d6b9d4466c7dfd13c1ae50a8a0f308e/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f547970655363726970742d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d74797065736372697074266c6f676f436f6c6f723d633261346666
+                            - img "TypeScript" [ref=e333]
+                          - link "Three.js" [ref=e334] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/23307cc1bb56eb6add9d1427d6c45073661fc5a2faf6f71130e471cdf5146ddd/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f54687265652e6a732d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d7468726565646f746a73266c6f676f436f6c6f723d633261346666
+                            - img "Three.js" [ref=e335]
+                      - 'cell "AI Integration Permalink: AI Integration Embedding language models into business workflows. Smart assistants, content generation, and AI-powered interfaces via API. Claude OpenAI Gemini Python" [ref=e336]':
+                        - generic [ref=e337]:
+                          - heading "AI Integration" [level=3] [ref=e338]
+                          - 'link "Permalink: AI Integration" [ref=e339] [cursor=pointer]':
+                            - /url: "#ai-integration"
+                            - img [ref=e340]
+                        - paragraph [ref=e342]: Embedding language models into business workflows. Smart assistants, content generation, and AI-powered interfaces via API.
+                        - paragraph [ref=e343]:
+                          - link "Claude" [ref=e344] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/44861623ee3d1ca0af69b30b80826031e93f7c45015b1badec7d8f3a592a77a5/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f436c617564652d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d616e7468726f706963266c6f676f436f6c6f723d633261346666
+                            - img "Claude" [ref=e345]
+                          - link "OpenAI" [ref=e346] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/6833326a084cf71c377a2f7b29e55139e4ea47a94165ecb2bb5bc94e18982af1/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4f70656e41492d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d6f70656e6169266c6f676f436f6c6f723d633261346666
+                            - img "OpenAI" [ref=e347]
+                          - link "Gemini" [ref=e348] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/179a52a4f1995a10b792e6eda32b25b03fafd08eea7e33d2a4ca3542e05658fa/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f47656d696e692d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d676f6f676c6567656d696e69266c6f676f436f6c6f723d633261346666
+                            - img "Gemini" [ref=e349]
+                          - link "Python" [ref=e350] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/468d2bd151d0691dfa1ca11af7e50676ddbfe9a91c118b958e7de564bdce8863/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f507974686f6e2d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d707974686f6e266c6f676f436f6c6f723d633261346666
+                            - img "Python" [ref=e351]
+                      - 'cell "Telegram Bots Permalink: Telegram Bots Bots with built-in payments (Telegram Pay, Stripe, YooKassa), CRM integration, notifications, and FSM logic. aiogram Stripe Redis Webhook" [ref=e352]':
+                        - generic [ref=e353]:
+                          - heading "Telegram Bots" [level=3] [ref=e354]
+                          - 'link "Permalink: Telegram Bots" [ref=e355] [cursor=pointer]':
+                            - /url: "#telegram-bots"
+                            - img [ref=e356]
+                        - paragraph [ref=e358]: Bots with built-in payments (Telegram Pay, Stripe, YooKassa), CRM integration, notifications, and FSM logic.
+                        - paragraph [ref=e359]:
+                          - link "aiogram" [ref=e360] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/42b3d3d0aa39fd43e4483c065481e16a1d39d5da07a6488188b13b366562ab10/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f61696f6772616d2d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d74656c656772616d266c6f676f436f6c6f723d633261346666
+                            - img "aiogram" [ref=e361]
+                          - link "Stripe" [ref=e362] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/bf3555a7bad136ce8ec8c9b1c12dc326353d7c748704a3d1f53c7b21610dd9fc/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f5374726970652d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d737472697065266c6f676f436f6c6f723d633261346666
+                            - img "Stripe" [ref=e363]
+                          - link "Redis" [ref=e364] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/0789eddee3517283cb03b64ed965029dc608f16e7ec7615a58e98722c074661f/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f52656469732d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d7265646973266c6f676f436f6c6f723d633261346666
+                            - img "Redis" [ref=e365]
+                          - link "Webhook" [ref=e366] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/352684115438d74d7426a7e530a93522ec5c385e2c1c642932422f5223528e1d/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f576562686f6f6b2d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d776562686f6f6b73266c6f676f436f6c6f723d633261346666
+                            - img "Webhook" [ref=e367]
+                - paragraph [ref=e368]:
+                  - link [ref=e369] [cursor=pointer]:
+                    - /url: /daminow/daminow/blob/main/divider.svg
+                - generic [ref=e370]:
+                  - heading "Tech Stack" [level=2] [ref=e371]
+                  - 'link "Permalink: Tech Stack" [ref=e372] [cursor=pointer]':
+                    - /url: "#tech-stack"
+                    - img [ref=e373]
+                - table [ref=e376]:
+                  - rowgroup [ref=e377]:
+                    - row "Frontend HTML5 CSS3 Sass Tailwind JavaScript TypeScript React Next.js Vue.js Three.js GSAP Vite Backend Node.js Express Python Django FastAPI Go REST API Databases PostgreSQL MySQL MongoDB Redis AI & LLM Claude OpenAI Gemini DevOps & Tools Docker Git GitHub Nginx Linux Vercel Payments Stripe PayPal Apple Pay Google Pay" [ref=e378]:
+                      - cell "Frontend HTML5 CSS3 Sass Tailwind JavaScript TypeScript React Next.js Vue.js Three.js GSAP Vite Backend Node.js Express Python Django FastAPI Go REST API" [ref=e379]:
+                        - paragraph [ref=e380]:
+                          - strong [ref=e381]: Frontend
+                        - paragraph [ref=e382]:
+                          - link "HTML5" [ref=e383] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/80a63cd0ade0b281f45140a1c05b08f4ec124767661c624279dd11142cc87e58/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f48544d4c352d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d68746d6c35266c6f676f436f6c6f723d633261346666
+                            - img "HTML5" [ref=e384]
+                          - link "CSS3" [ref=e385] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/2dadea6621a1440180fb07e5d53c02a1b63db403675cb5b723bcbf8dff0db258/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f435353332d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d63737333266c6f676f436f6c6f723d633261346666
+                            - img "CSS3" [ref=e386]
+                          - link "Sass" [ref=e387] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/3dc8773e9de12406a41ff92fe6fa308f0b75b9754b89ba394a100274c03876f8/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f536173732d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d73617373266c6f676f436f6c6f723d633261346666
+                            - img "Sass" [ref=e388]
+                          - link "Tailwind" [ref=e389] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/10e574be5ca31871431bc3ff04c143bedc729039d493159f4db035782e953224/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f5461696c77696e642d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d7461696c77696e64637373266c6f676f436f6c6f723d633261346666
+                            - img "Tailwind" [ref=e390]
+                          - link "JavaScript" [ref=e391] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/da815925904ad018e09397e3b7595f06d88a6e534e4ea939ca7c6db3fb39a757/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4a6176615363726970742d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d6a617661736372697074266c6f676f436f6c6f723d633261346666
+                            - img "JavaScript" [ref=e392]
+                          - link "TypeScript" [ref=e393] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/141152c4767934eedc88d5eaec966df79d6b9d4466c7dfd13c1ae50a8a0f308e/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f547970655363726970742d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d74797065736372697074266c6f676f436f6c6f723d633261346666
+                            - img "TypeScript" [ref=e394]
+                          - link "React" [ref=e395] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/a4aa636cc3fc034235cb0bd04c766537553db300a0f5f8017f7f54c9c0d4e02c/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f52656163742d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d7265616374266c6f676f436f6c6f723d633261346666
+                            - img "React" [ref=e396]
+                          - link "Next.js" [ref=e397] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/9ca3440e8790d9ff0b8a7bee65fb49cc5ba52517cbe2888584e624f5e2170bb5/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4e6578742e6a732d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d6e657874646f746a73266c6f676f436f6c6f723d633261346666
+                            - img "Next.js" [ref=e398]
+                          - link "Vue.js" [ref=e399] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/90a8928b64a91cfc10a1124b8471b26354c9e3ff9181ff21f3383b0f24e24f05/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f5675652e6a732d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d767565646f746a73266c6f676f436f6c6f723d633261346666
+                            - img "Vue.js" [ref=e400]
+                          - link "Three.js" [ref=e401] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/23307cc1bb56eb6add9d1427d6c45073661fc5a2faf6f71130e471cdf5146ddd/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f54687265652e6a732d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d7468726565646f746a73266c6f676f436f6c6f723d633261346666
+                            - img "Three.js" [ref=e402]
+                          - link "GSAP" [ref=e403] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/6371fb71e6c195ad4b916f3cdbed214807b8979edc0cfa54ae9dd017f705796e/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f475341502d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d677265656e736f636b266c6f676f436f6c6f723d633261346666
+                            - img "GSAP" [ref=e404]
+                          - link "Vite" [ref=e405] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/91577ddd2af59fc6411875c14fb5a17d7e8e13783ffcf1212ebd00ea9b96f340/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f566974652d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d76697465266c6f676f436f6c6f723d633261346666
+                            - img "Vite" [ref=e406]
+                        - paragraph [ref=e407]:
+                          - strong [ref=e408]: Backend
+                        - paragraph [ref=e409]:
+                          - link "Node.js" [ref=e410] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/6ed4bdd06e89e6db66b7fba1d1c275357d78e70440af5fbc80306809990f30e3/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4e6f64652e6a732d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d6e6f6465646f746a73266c6f676f436f6c6f723d633261346666
+                            - img "Node.js" [ref=e411]
+                          - link "Express" [ref=e412] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/6db4d1039e8f6fa2b087c28ac404c816236a9210c82c7e90402b037aa4d71d3b/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f457870726573732d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d65787072657373266c6f676f436f6c6f723d633261346666
+                            - img "Express" [ref=e413]
+                          - link "Python" [ref=e414] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/468d2bd151d0691dfa1ca11af7e50676ddbfe9a91c118b958e7de564bdce8863/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f507974686f6e2d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d707974686f6e266c6f676f436f6c6f723d633261346666
+                            - img "Python" [ref=e415]
+                          - link "Django" [ref=e416] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/78c7c42f46496595ec302ff029a9656cb65e75dc740d53aaed05fca8138c7968/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f446a616e676f2d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d646a616e676f266c6f676f436f6c6f723d633261346666
+                            - img "Django" [ref=e417]
+                          - link "FastAPI" [ref=e418] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/783d51628fab03e9c848f3e0f658435e8e7801ed8f2f652f136f0fbae68d7866/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f466173744150492d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d66617374617069266c6f676f436f6c6f723d633261346666
+                            - img "FastAPI" [ref=e419]
+                          - link "Go" [ref=e420] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/ac26dde82a8437a01445abfb4277c95d888400432fd1af599dec63d378686472/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f476f2d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d676f266c6f676f436f6c6f723d633261346666
+                            - img "Go" [ref=e421]
+                          - link "REST API" [ref=e422] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/a4ea72c1e84498394d3b06b646da6a4459b588cbbc424caec24c65b0e063c7db/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f524553545f4150492d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d6f70656e617069696e6974696174697665266c6f676f436f6c6f723d633261346666
+                            - img "REST API" [ref=e423]
+                      - cell "Databases PostgreSQL MySQL MongoDB Redis AI & LLM Claude OpenAI Gemini DevOps & Tools Docker Git GitHub Nginx Linux Vercel Payments Stripe PayPal Apple Pay Google Pay" [ref=e424]:
+                        - paragraph [ref=e425]:
+                          - strong [ref=e426]: Databases
+                        - paragraph [ref=e427]:
+                          - link "PostgreSQL" [ref=e428] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/945a5fbefcff61495eed231a29f6669f73eadb118e00dc03e5e7a52c3a1f2c84/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f506f737467726553514c2d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d706f737467726573716c266c6f676f436f6c6f723d633261346666
+                            - img "PostgreSQL" [ref=e429]
+                          - link "MySQL" [ref=e430] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/46406e78620620ffe901693124904fded2cc3d459101f2fec4bfca39f334901a/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4d7953514c2d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d6d7973716c266c6f676f436f6c6f723d633261346666
+                            - img "MySQL" [ref=e431]
+                          - link "MongoDB" [ref=e432] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/3b38bb197c11374a95c63f3e991cdc4f1321f6c4de0f54085b87cb3fc39cd499/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4d6f6e676f44422d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d6d6f6e676f6462266c6f676f436f6c6f723d633261346666
+                            - img "MongoDB" [ref=e433]
+                          - link "Redis" [ref=e434] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/0789eddee3517283cb03b64ed965029dc608f16e7ec7615a58e98722c074661f/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f52656469732d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d7265646973266c6f676f436f6c6f723d633261346666
+                            - img "Redis" [ref=e435]
+                        - paragraph [ref=e436]:
+                          - strong [ref=e437]: AI & LLM
+                        - paragraph [ref=e438]:
+                          - link "Claude" [ref=e439] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/44861623ee3d1ca0af69b30b80826031e93f7c45015b1badec7d8f3a592a77a5/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f436c617564652d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d616e7468726f706963266c6f676f436f6c6f723d633261346666
+                            - img "Claude" [ref=e440]
+                          - link "OpenAI" [ref=e441] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/6833326a084cf71c377a2f7b29e55139e4ea47a94165ecb2bb5bc94e18982af1/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4f70656e41492d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d6f70656e6169266c6f676f436f6c6f723d633261346666
+                            - img "OpenAI" [ref=e442]
+                          - link "Gemini" [ref=e443] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/179a52a4f1995a10b792e6eda32b25b03fafd08eea7e33d2a4ca3542e05658fa/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f47656d696e692d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d676f6f676c6567656d696e69266c6f676f436f6c6f723d633261346666
+                            - img "Gemini" [ref=e444]
+                        - paragraph [ref=e445]:
+                          - strong [ref=e446]: DevOps & Tools
+                        - paragraph [ref=e447]:
+                          - link "Docker" [ref=e448] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/8b4d1e9276f00536d53439c0a7280249f2d6b05ff623d0c87cd6ea9c47c911b9/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f446f636b65722d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d646f636b6572266c6f676f436f6c6f723d633261346666
+                            - img "Docker" [ref=e449]
+                          - link "Git" [ref=e450] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/867fbbbc33b7afd223c7e8963f9fd73cf295ac822d9bbaa2cc7382e66a1d296b/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4769742d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d676974266c6f676f436f6c6f723d633261346666
+                            - img "Git" [ref=e451]
+                          - link "GitHub" [ref=e452] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/ee9996a1447dd8b4334f429e34c174d1310ef3ba4a85267d7e9463bcf900854e/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4769744875622d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d676974687562266c6f676f436f6c6f723d633261346666
+                            - img "GitHub" [ref=e453]
+                          - link "Nginx" [ref=e454] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/369743c0ee1ddd030be41d9c5f948e7252811b958c303fdc2c707bf38bdbcdf5/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4e67696e782d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d6e67696e78266c6f676f436f6c6f723d633261346666
+                            - img "Nginx" [ref=e455]
+                          - link "Linux" [ref=e456] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/c26d1112c741d5b297767c008d92eb395378ebb6f582b0fed758b00119eb2708/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4c696e75782d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d6c696e7578266c6f676f436f6c6f723d633261346666
+                            - img "Linux" [ref=e457]
+                          - link "Vercel" [ref=e458] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/4ad647f4f9950031f193b1500338314f42ecd6a0b780f9b308e91720b4457bca/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f56657263656c2d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d76657263656c266c6f676f436f6c6f723d633261346666
+                            - img "Vercel" [ref=e459]
+                        - paragraph [ref=e460]:
+                          - strong [ref=e461]: Payments
+                        - paragraph [ref=e462]:
+                          - link "Stripe" [ref=e463] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/bf3555a7bad136ce8ec8c9b1c12dc326353d7c748704a3d1f53c7b21610dd9fc/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f5374726970652d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d737472697065266c6f676f436f6c6f723d633261346666
+                            - img "Stripe" [ref=e464]
+                          - link "PayPal" [ref=e465] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/42a753b6b83c2301dc5ec25203d32b0f3201730977440fa42e917f04cf5b8793/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f50617950616c2d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d70617970616c266c6f676f436f6c6f723d633261346666
+                            - img "PayPal" [ref=e466]
+                          - link "Apple Pay" [ref=e467] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/9e2ea45503a52639c70985af4110ccc2036103b80ca4e4ac4716ef092b449031/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4170706c655f5061792d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d6170706c65706179266c6f676f436f6c6f723d633261346666
+                            - img "Apple Pay" [ref=e468]
+                          - link "Google Pay" [ref=e469] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/fcb936842ece9f3e1938c96b3500e36723c220123ab9791eacc3472934fc87ad/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f476f6f676c655f5061792d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d676f6f676c65706179266c6f676f436f6c6f723d633261346666
+                            - img "Google Pay" [ref=e470]
+                - paragraph [ref=e471]:
+                  - link [ref=e472] [cursor=pointer]:
+                    - /url: /daminow/daminow/blob/main/divider.svg
+                - generic [ref=e473]:
+                  - heading "Featured Projects" [level=2] [ref=e474]
+                  - 'link "Permalink: Featured Projects" [ref=e475] [cursor=pointer]':
+                    - /url: "#featured-projects"
+                    - img [ref=e476]
+                - table [ref=e479]:
+                  - rowgroup [ref=e480]:
+                    - 'row "RU PMDG Permalink: RU PMDG Corporate website for a pharmaceutical company with dynamic content, admin panel, and SEO optimization. React TypeScript MUI Node.js Portfolio Permalink: Portfolio Personal website with 3D scenes, physics-based interactions, AI chat assistant, and multilingual support. React Three.js GSAP TypeScript" [ref=e481]':
+                      - 'cell "RU PMDG Permalink: RU PMDG Corporate website for a pharmaceutical company with dynamic content, admin panel, and SEO optimization. React TypeScript MUI Node.js" [ref=e482]':
+                        - generic [ref=e483]:
+                          - heading "RU PMDG" [level=3] [ref=e484]:
+                            - link "RU PMDG" [ref=e485] [cursor=pointer]:
+                              - /url: https://rupmdg.com
+                          - 'link "Permalink: RU PMDG" [ref=e486] [cursor=pointer]':
+                            - /url: "#ru-pmdg"
+                            - img [ref=e487]
+                        - paragraph [ref=e489]: Corporate website for a pharmaceutical company with dynamic content, admin panel, and SEO optimization.
+                        - paragraph [ref=e490]:
+                          - link "React" [ref=e491] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/a4aa636cc3fc034235cb0bd04c766537553db300a0f5f8017f7f54c9c0d4e02c/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f52656163742d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d7265616374266c6f676f436f6c6f723d633261346666
+                            - img "React" [ref=e492]
+                          - link "TypeScript" [ref=e493] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/141152c4767934eedc88d5eaec966df79d6b9d4466c7dfd13c1ae50a8a0f308e/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f547970655363726970742d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d74797065736372697074266c6f676f436f6c6f723d633261346666
+                            - img "TypeScript" [ref=e494]
+                          - link "MUI" [ref=e495] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/b76c64304446c330b759e03c4dadb27deb85407622f6da07da3e480c1ecab434/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4d55492d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d6d7569266c6f676f436f6c6f723d633261346666
+                            - img "MUI" [ref=e496]
+                          - link "Node.js" [ref=e497] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/6ed4bdd06e89e6db66b7fba1d1c275357d78e70440af5fbc80306809990f30e3/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4e6f64652e6a732d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d6e6f6465646f746a73266c6f676f436f6c6f723d633261346666
+                            - img "Node.js" [ref=e498]
+                      - 'cell "Portfolio Permalink: Portfolio Personal website with 3D scenes, physics-based interactions, AI chat assistant, and multilingual support. React Three.js GSAP TypeScript" [ref=e499]':
+                        - generic [ref=e500]:
+                          - heading "Portfolio" [level=3] [ref=e501]:
+                            - link "Portfolio" [ref=e502] [cursor=pointer]:
+                              - /url: https://daminov.net
+                          - 'link "Permalink: Portfolio" [ref=e503] [cursor=pointer]':
+                            - /url: "#portfolio"
+                            - img [ref=e504]
+                        - paragraph [ref=e506]: Personal website with 3D scenes, physics-based interactions, AI chat assistant, and multilingual support.
+                        - paragraph [ref=e507]:
+                          - link "React" [ref=e508] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/a4aa636cc3fc034235cb0bd04c766537553db300a0f5f8017f7f54c9c0d4e02c/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f52656163742d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d7265616374266c6f676f436f6c6f723d633261346666
+                            - img "React" [ref=e509]
+                          - link "Three.js" [ref=e510] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/23307cc1bb56eb6add9d1427d6c45073661fc5a2faf6f71130e471cdf5146ddd/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f54687265652e6a732d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d7468726565646f746a73266c6f676f436f6c6f723d633261346666
+                            - img "Three.js" [ref=e511]
+                          - link "GSAP" [ref=e512] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/6371fb71e6c195ad4b916f3cdbed214807b8979edc0cfa54ae9dd017f705796e/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f475341502d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d677265656e736f636b266c6f676f436f6c6f723d633261346666
+                            - img "GSAP" [ref=e513]
+                          - link "TypeScript" [ref=e514] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/141152c4767934eedc88d5eaec966df79d6b9d4466c7dfd13c1ae50a8a0f308e/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f547970655363726970742d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d74797065736372697074266c6f676f436f6c6f723d633261346666
+                            - img "TypeScript" [ref=e515]
+                    - 'row "AI Control Center Permalink: AI Control Center Management dashboard for multiple AI models — monitoring, prompt engineering, and usage analytics. Python FastAPI Claude API React E-Commerce Platform Permalink: E-Commerce Platform Full-stack online store with payment processing, inventory management, and real-time order tracking. Go React PostgreSQL Stripe" [ref=e516]':
+                      - 'cell "AI Control Center Permalink: AI Control Center Management dashboard for multiple AI models — monitoring, prompt engineering, and usage analytics. Python FastAPI Claude API React" [ref=e517]':
+                        - generic [ref=e518]:
+                          - heading "AI Control Center" [level=3] [ref=e519]
+                          - 'link "Permalink: AI Control Center" [ref=e520] [cursor=pointer]':
+                            - /url: "#ai-control-center"
+                            - img [ref=e521]
+                        - paragraph [ref=e523]: Management dashboard for multiple AI models — monitoring, prompt engineering, and usage analytics.
+                        - paragraph [ref=e524]:
+                          - link "Python" [ref=e525] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/468d2bd151d0691dfa1ca11af7e50676ddbfe9a91c118b958e7de564bdce8863/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f507974686f6e2d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d707974686f6e266c6f676f436f6c6f723d633261346666
+                            - img "Python" [ref=e526]
+                          - link "FastAPI" [ref=e527] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/783d51628fab03e9c848f3e0f658435e8e7801ed8f2f652f136f0fbae68d7866/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f466173744150492d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d66617374617069266c6f676f436f6c6f723d633261346666
+                            - img "FastAPI" [ref=e528]
+                          - link "Claude API" [ref=e529] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/f9314a4f00f16951054b37c3d32dfcb8f8cdcbc8d9d94ac6df53730ea3874123/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f436c617564655f4150492d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d616e7468726f706963266c6f676f436f6c6f723d633261346666
+                            - img "Claude API" [ref=e530]
+                          - link "React" [ref=e531] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/a4aa636cc3fc034235cb0bd04c766537553db300a0f5f8017f7f54c9c0d4e02c/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f52656163742d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d7265616374266c6f676f436f6c6f723d633261346666
+                            - img "React" [ref=e532]
+                      - 'cell "E-Commerce Platform Permalink: E-Commerce Platform Full-stack online store with payment processing, inventory management, and real-time order tracking. Go React PostgreSQL Stripe" [ref=e533]':
+                        - generic [ref=e534]:
+                          - heading "E-Commerce Platform" [level=3] [ref=e535]
+                          - 'link "Permalink: E-Commerce Platform" [ref=e536] [cursor=pointer]':
+                            - /url: "#e-commerce-platform"
+                            - img [ref=e537]
+                        - paragraph [ref=e539]: Full-stack online store with payment processing, inventory management, and real-time order tracking.
+                        - paragraph [ref=e540]:
+                          - link "Go" [ref=e541] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/ac26dde82a8437a01445abfb4277c95d888400432fd1af599dec63d378686472/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f476f2d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d676f266c6f676f436f6c6f723d633261346666
+                            - img "Go" [ref=e542]
+                          - link "React" [ref=e543] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/a4aa636cc3fc034235cb0bd04c766537553db300a0f5f8017f7f54c9c0d4e02c/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f52656163742d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d7265616374266c6f676f436f6c6f723d633261346666
+                            - img "React" [ref=e544]
+                          - link "PostgreSQL" [ref=e545] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/945a5fbefcff61495eed231a29f6669f73eadb118e00dc03e5e7a52c3a1f2c84/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f506f737467726553514c2d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d706f737467726573716c266c6f676f436f6c6f723d633261346666
+                            - img "PostgreSQL" [ref=e546]
+                          - link "Stripe" [ref=e547] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/bf3555a7bad136ce8ec8c9b1c12dc326353d7c748704a3d1f53c7b21610dd9fc/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f5374726970652d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d737472697065266c6f676f436f6c6f723d633261346666
+                            - img "Stripe" [ref=e548]
+                    - 'row "SEHRIYO Bot Permalink: SEHRIYO Bot Telegram bot for a residential complex — apartment selection, booking, payments, and admin notifications via FSM. Python aiogram PostgreSQL Redis OrtoUZ Permalink: OrtoUZ Medical platform for orthodontic clinic — appointment scheduling, patient records, and treatment tracking. TypeScript React Node.js PostgreSQL" [ref=e549]':
+                      - 'cell "SEHRIYO Bot Permalink: SEHRIYO Bot Telegram bot for a residential complex — apartment selection, booking, payments, and admin notifications via FSM. Python aiogram PostgreSQL Redis" [ref=e550]':
+                        - generic [ref=e551]:
+                          - heading "SEHRIYO Bot" [level=3] [ref=e552]
+                          - 'link "Permalink: SEHRIYO Bot" [ref=e553] [cursor=pointer]':
+                            - /url: "#sehriyo-bot"
+                            - img [ref=e554]
+                        - paragraph [ref=e556]: Telegram bot for a residential complex — apartment selection, booking, payments, and admin notifications via FSM.
+                        - paragraph [ref=e557]:
+                          - link "Python" [ref=e558] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/468d2bd151d0691dfa1ca11af7e50676ddbfe9a91c118b958e7de564bdce8863/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f507974686f6e2d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d707974686f6e266c6f676f436f6c6f723d633261346666
+                            - img "Python" [ref=e559]
+                          - link "aiogram" [ref=e560] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/42b3d3d0aa39fd43e4483c065481e16a1d39d5da07a6488188b13b366562ab10/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f61696f6772616d2d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d74656c656772616d266c6f676f436f6c6f723d633261346666
+                            - img "aiogram" [ref=e561]
+                          - link "PostgreSQL" [ref=e562] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/945a5fbefcff61495eed231a29f6669f73eadb118e00dc03e5e7a52c3a1f2c84/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f506f737467726553514c2d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d706f737467726573716c266c6f676f436f6c6f723d633261346666
+                            - img "PostgreSQL" [ref=e563]
+                          - link "Redis" [ref=e564] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/0789eddee3517283cb03b64ed965029dc608f16e7ec7615a58e98722c074661f/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f52656469732d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d7265646973266c6f676f436f6c6f723d633261346666
+                            - img "Redis" [ref=e565]
+                      - 'cell "OrtoUZ Permalink: OrtoUZ Medical platform for orthodontic clinic — appointment scheduling, patient records, and treatment tracking. TypeScript React Node.js PostgreSQL" [ref=e566]':
+                        - generic [ref=e567]:
+                          - heading "OrtoUZ" [level=3] [ref=e568]
+                          - 'link "Permalink: OrtoUZ" [ref=e569] [cursor=pointer]':
+                            - /url: "#ortouz"
+                            - img [ref=e570]
+                        - paragraph [ref=e572]: Medical platform for orthodontic clinic — appointment scheduling, patient records, and treatment tracking.
+                        - paragraph [ref=e573]:
+                          - link "TypeScript" [ref=e574] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/141152c4767934eedc88d5eaec966df79d6b9d4466c7dfd13c1ae50a8a0f308e/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f547970655363726970742d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d74797065736372697074266c6f676f436f6c6f723d633261346666
+                            - img "TypeScript" [ref=e575]
+                          - link "React" [ref=e576] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/a4aa636cc3fc034235cb0bd04c766537553db300a0f5f8017f7f54c9c0d4e02c/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f52656163742d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d7265616374266c6f676f436f6c6f723d633261346666
+                            - img "React" [ref=e577]
+                          - link "Node.js" [ref=e578] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/6ed4bdd06e89e6db66b7fba1d1c275357d78e70440af5fbc80306809990f30e3/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4e6f64652e6a732d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d6e6f6465646f746a73266c6f676f436f6c6f723d633261346666
+                            - img "Node.js" [ref=e579]
+                          - link "PostgreSQL" [ref=e580] [cursor=pointer]:
+                            - /url: https://camo.githubusercontent.com/945a5fbefcff61495eed231a29f6669f73eadb118e00dc03e5e7a52c3a1f2c84/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f506f737467726553514c2d3062303830633f7374796c653d666c61742d737175617265266c6f676f3d706f737467726573716c266c6f676f436f6c6f723d633261346666
+                            - img "PostgreSQL" [ref=e581]
+                - paragraph [ref=e582]:
+                  - link "All Projects" [ref=e583] [cursor=pointer]:
+                    - /url: https://daminov.net
+                    - img "All Projects" [ref=e584]
+                - paragraph [ref=e585]:
+                  - link [ref=e586] [cursor=pointer]:
+                    - /url: /daminow/daminow/blob/main/divider.svg
+                - generic [ref=e587]:
+                  - heading "Experience" [level=2] [ref=e588]
+                  - 'link "Permalink: Experience" [ref=e589] [cursor=pointer]':
+                    - /url: "#experience"
+                    - img [ref=e590]
+                - table [ref=e593]:
+                  - rowgroup [ref=e594]:
+                    - row "Backend Design Frontend PM CMS DB DevOps AI" [ref=e595]:
+                      - cell "Backend Design Frontend PM" [ref=e596]:
+                        - link "Backend" [ref=e597] [cursor=pointer]:
+                          - /url: https://camo.githubusercontent.com/4ec841deb7c50ff538484084cfd253db1e0a7a4bf2ad32d9e9a5e9f3af160da4/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4261636b656e645f446576656c6f706d656e742d362b5f79656172732d6332613466663f7374796c653d666f722d7468652d6261646765266c6162656c436f6c6f723d306230383063
+                          - img "Backend" [ref=e598]
+                        - link "Design" [ref=e599] [cursor=pointer]:
+                          - /url: https://camo.githubusercontent.com/e020d96dcd9d1701ba005d0b4454ffec0130f9d5c8dd7f52d58238e56fa6a00d/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f44657369676e2c5f50686f746f5f265f566964656f2d372b5f79656172732d6332613466663f7374796c653d666f722d7468652d6261646765266c6162656c436f6c6f723d306230383063
+                          - img "Design" [ref=e600]
+                        - link "Frontend" [ref=e601] [cursor=pointer]:
+                          - /url: https://camo.githubusercontent.com/7d73eab67e9def894d5e468fb7a4ed3dc3eab8f82eed7a78f0074558c2674fa7/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f46726f6e74656e645f446576656c6f706d656e742d352b5f79656172732d6332613466663f7374796c653d666f722d7468652d6261646765266c6162656c436f6c6f723d306230383063
+                          - img "Frontend" [ref=e602]
+                        - link "PM" [ref=e603] [cursor=pointer]:
+                          - /url: https://camo.githubusercontent.com/1682e4b46dfa95d88f52231e1b6a11d48feb80cb5bc4183901be991f8b6a1a93/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f50726f6a6563745f4d616e6167656d656e742d352b5f79656172732d6332613466663f7374796c653d666f722d7468652d6261646765266c6162656c436f6c6f723d306230383063
+                          - img "PM" [ref=e604]
+                      - cell "CMS DB DevOps AI" [ref=e605]:
+                        - link "CMS" [ref=e606] [cursor=pointer]:
+                          - /url: https://camo.githubusercontent.com/0444359806fa8b7cb87bfb295520a3cc7d0c00aa030439e3a227b00d41bd46b4/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f434d535f265f576562736974655f4275696c646572732d372b5f79656172732d6332613466663f7374796c653d666f722d7468652d6261646765266c6162656c436f6c6f723d306230383063
+                          - img "CMS" [ref=e607]
+                        - link "DB" [ref=e608] [cursor=pointer]:
+                          - /url: https://camo.githubusercontent.com/eb3544f1e2ff0490a6bbd4cdc097c28644faa4c0d0ac0d30282364f27ffd0f2d/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4461746162617365732d342b5f79656172732d6332613466663f7374796c653d666f722d7468652d6261646765266c6162656c436f6c6f723d306230383063
+                          - img "DB" [ref=e609]
+                        - link "DevOps" [ref=e610] [cursor=pointer]:
+                          - /url: https://camo.githubusercontent.com/5cef30d113a4ed6fc2d66a368f23ef02d64c83d4cef1c3c5a11dddebf257ecbe/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4465764f70732d342b5f79656172732d6332613466663f7374796c653d666f722d7468652d6261646765266c6162656c436f6c6f723d306230383063
+                          - img "DevOps" [ref=e611]
+                        - link "AI" [ref=e612] [cursor=pointer]:
+                          - /url: https://camo.githubusercontent.com/4dacc10811facabf7110ee25151d5331b724822f7f691dd1494d7a27383449fd/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f41495f265f4c4c4d5f496e746567726174696f6e2d342b5f79656172732d6332613466663f7374796c653d666f722d7468652d6261646765266c6162656c436f6c6f723d306230383063
+                          - img "AI" [ref=e613]
+                - paragraph [ref=e614]:
+                  - link [ref=e615] [cursor=pointer]:
+                    - /url: /daminow/daminow/blob/main/divider.svg
+                - generic [ref=e616]:
+                  - heading "GitHub Stats" [level=2] [ref=e617]
+                  - 'link "Permalink: GitHub Stats" [ref=e618] [cursor=pointer]':
+                    - /url: "#github-stats"
+                    - img [ref=e619]
+                - paragraph [ref=e621]:
+                  - link "GitHub Stats" [ref=e622] [cursor=pointer]:
+                    - /url: https://camo.githubusercontent.com/7cc9246d1c7d49b9b988cc54d44dff60f607c2b102be35ef897892f35d3055ab/68747470733a2f2f6769746875622d726561646d652d73746174732e76657263656c2e6170702f6170693f757365726e616d653d64616d696e6f772673686f775f69636f6e733d7472756526686964655f626f726465723d7472756526696e636c7564655f616c6c5f636f6d6d6974733d7472756526636f756e745f707269766174653d747275652662675f636f6c6f723d306230383063267469746c655f636f6c6f723d63326134666626746578745f636f6c6f723d6561653565632669636f6e5f636f6c6f723d6332613466662672696e675f636f6c6f723d376634306666
+                    - img "GitHub Stats" [ref=e623]
+                  - link "Top Languages" [ref=e624] [cursor=pointer]:
+                    - /url: https://camo.githubusercontent.com/316da5dffe3b064c707d970abbfd5bc2944098347c1d40edbcaef24a13687c9e/68747470733a2f2f6769746875622d726561646d652d73746174732e76657263656c2e6170702f6170692f746f702d6c616e67732f3f757365726e616d653d64616d696e6f77266c61796f75743d636f6d7061637426686964655f626f726465723d747275652662675f636f6c6f723d306230383063267469746c655f636f6c6f723d63326134666626746578745f636f6c6f723d656165356563266c616e67735f636f756e743d38
+                    - img "Top Languages" [ref=e625]
+                - paragraph [ref=e626]:
+                  - link "GitHub Streak" [ref=e627] [cursor=pointer]:
+                    - /url: https://camo.githubusercontent.com/0bf3c75feab40bac9b494c12c31cbfdf97738c61429fe11bcd5211c4dc7d1c4a/68747470733a2f2f73747265616b2d73746174732e64656d6f6c61622e636f6d3f757365723d64616d696e6f7726686964655f626f726465723d74727565266261636b67726f756e643d3062303830632672696e673d37663430666626666972653d633261346666266375727253747265616b4c6162656c3d63326134666626736964654c6162656c733d633261346666266375727253747265616b4e756d3d65616535656326736964654e756d733d6561653565632664617465733d356535653565
+                    - img "GitHub Streak" [ref=e628]
+                - paragraph [ref=e629]:
+                  - link "Activity Graph" [ref=e630] [cursor=pointer]:
+                    - /url: https://camo.githubusercontent.com/3ad112f5b1ad7a00243271d2bb4b8567ec726316cc59d3db9e124e223da2d1ff/68747470733a2f2f6769746875622d726561646d652d61637469766974792d67726170682e76657263656c2e6170702f67726170683f757365726e616d653d64616d696e6f772662675f636f6c6f723d30623038306326636f6c6f723d633261346666266c696e653d37663430666626706f696e743d63326134666626617265613d7472756526617265615f636f6c6f723d37663430666626686964655f626f726465723d74727565
+                    - img "Activity Graph" [ref=e631]
+                - paragraph [ref=e632]:
+                  - link "Trophies" [ref=e633] [cursor=pointer]:
+                    - /url: https://github.com/ryo-ma/github-profile-trophy
+                    - img "Trophies" [ref=e634]
+                - paragraph [ref=e635]:
+                  - link [ref=e636] [cursor=pointer]:
+                    - /url: /daminow/daminow/blob/main/divider.svg
+                - paragraph [ref=e637]:
+                  - link "Portfolio" [ref=e638] [cursor=pointer]:
+                    - /url: https://daminov.net
+                    - img "Portfolio" [ref=e639]
+                  - text: ·
+                  - link "Telegram" [ref=e640] [cursor=pointer]:
+                    - /url: https://t.me/tim_daminov
+                    - img "Telegram" [ref=e641]
+                  - text: ·
+                  - link "Email" [ref=e642] [cursor=pointer]:
+                    - /url: mailto:t@daminov.net
+                    - img "Email" [ref=e643]
+                - paragraph [ref=e644]:
+                  - link "Profile Views" [ref=e645] [cursor=pointer]:
+                    - /url: https://camo.githubusercontent.com/5632221839d32fc070ea6568345982413d13c4ed35cdd7803efb94755ce7f5bf/68747470733a2f2f6b6f6d617265762e636f6d2f67687076632f3f757365726e616d653d64616d696e6f7726636f6c6f723d376634306666267374796c653d666c61742d737175617265266c6162656c3d50726f66696c652b5669657773
+                    - img "Profile Views" [ref=e646]
+                - paragraph [ref=e647]:
+                  - subscript [ref=e648]:
+                    - text: Open to new projects —
+                    - link "let's build something great" [ref=e649] [cursor=pointer]:
+                      - /url: https://t.me/tim_daminov
+        - generic [ref=e653]:
+          - generic [ref=e656]:
+            - heading "About" [level=2] [ref=e657]
+            - paragraph [ref=e658]: GitHub Profile
+            - heading "Resources" [level=3] [ref=e659]
+            - link "Readme" [ref=e661] [cursor=pointer]:
+              - /url: "#readme-ov-file"
+              - img [ref=e662]
+              - text: Readme
+            - link "Activity" [ref=e665] [cursor=pointer]:
+              - /url: /daminow/daminow/activity
+              - img [ref=e666]
+              - text: Activity
+            - heading "Stars" [level=3] [ref=e668]
+            - link "0 stars" [ref=e670] [cursor=pointer]:
+              - /url: /daminow/daminow/stargazers
+              - img [ref=e671]
+              - strong [ref=e673]: "0"
+              - text: stars
+            - heading "Watchers" [level=3] [ref=e674]
+            - link "0 watching" [ref=e676] [cursor=pointer]:
+              - /url: /daminow/daminow/watchers
+              - img [ref=e677]
+              - strong [ref=e679]: "0"
+              - text: watching
+            - heading "Forks" [level=3] [ref=e680]
+            - link "0 forks" [ref=e682] [cursor=pointer]:
+              - /url: /daminow/daminow/forks
+              - img [ref=e683]
+              - strong [ref=e685]: "0"
+              - text: forks
+            - link "Report repository" [ref=e687] [cursor=pointer]:
+              - /url: /contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Fdaminow%2Fdaminow&report=daminow+%28user%29
+          - generic [ref=e689]:
+            - heading "Releases" [level=2] [ref=e690]:
+              - link "Releases" [ref=e691] [cursor=pointer]:
+                - /url: /daminow/daminow/releases
+            - generic [ref=e692]: No releases published
+          - generic [ref=e694]:
+            - heading "Packages" [level=2] [ref=e695]:
+              - link "Packages" [ref=e696] [cursor=pointer]:
+                - /url: /users/daminow/packages?repo_name=daminow
+            - generic [ref=e697]: No packages published
+          - generic [ref=e699]:
+            - heading "Contributors 2" [level=2] [ref=e700]:
+              - link "Contributors 2" [ref=e701] [cursor=pointer]:
+                - /url: /daminow/daminow/graphs/contributors
+                - text: Contributors
+                - generic "2" [ref=e702]
+            - list [ref=e703]:
+              - listitem [ref=e704]:
+                - link "@daminow" [ref=e705] [cursor=pointer]:
+                  - /url: https://github.com/daminow
+                  - img "@daminow" [ref=e706]
+                - link "daminow Timur Daminov" [ref=e708] [cursor=pointer]:
+                  - /url: https://github.com/daminow
+                  - strong [ref=e709]: daminow
+                  - text: Timur Daminov
+              - listitem [ref=e710]:
+                - link "@claude" [ref=e711] [cursor=pointer]:
+                  - /url: https://github.com/claude
+                  - img "@claude" [ref=e712]
+                - link "claude Claude" [ref=e714] [cursor=pointer]:
+                  - /url: https://github.com/claude
+                  - strong [ref=e715]: claude
+                  - text: Claude
+  - contentinfo [ref=e717]:
+    - heading "Footer" [level=2] [ref=e718]
+    - generic [ref=e719]:
+      - generic [ref=e720]:
+        - link "GitHub Homepage" [ref=e721] [cursor=pointer]:
+          - /url: https://github.com
+          - img [ref=e722]
+        - generic [ref=e724]: © 2026 GitHub, Inc.
+      - navigation "Footer" [ref=e725]:
+        - heading "Footer navigation" [level=3] [ref=e726]
+        - list "Footer navigation" [ref=e727]:
+          - listitem [ref=e728]:
+            - link "Terms" [ref=e729] [cursor=pointer]:
+              - /url: https://docs.github.com/site-policy/github-terms/github-terms-of-service
+          - listitem [ref=e730]:
+            - link "Privacy" [ref=e731] [cursor=pointer]:
+              - /url: https://docs.github.com/site-policy/privacy-policies/github-privacy-statement
+          - listitem [ref=e732]:
+            - link "Security" [ref=e733] [cursor=pointer]:
+              - /url: https://github.com/security
+          - listitem [ref=e734]:
+            - link "Status" [ref=e735] [cursor=pointer]:
+              - /url: https://www.githubstatus.com/
+          - listitem [ref=e736]:
+            - link "Community" [ref=e737] [cursor=pointer]:
+              - /url: https://github.community/
+          - listitem [ref=e738]:
+            - link "Docs" [ref=e739] [cursor=pointer]:
+              - /url: https://docs.github.com/
+          - listitem [ref=e740]:
+            - link "Contact" [ref=e741] [cursor=pointer]:
+              - /url: https://support.github.com?tags=dotcom-footer
+          - listitem [ref=e742]:
+            - button "Manage cookies" [ref=e744] [cursor=pointer]
+          - listitem [ref=e745]:
+            - button "Do not share my personal information" [ref=e747] [cursor=pointer]
