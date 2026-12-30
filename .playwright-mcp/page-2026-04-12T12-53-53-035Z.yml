@@ -1,0 +1,759 @@
+- generic [ref=e2]:
+  - region
+  - generic [ref=e3]:
+    - link "Skip to content" [ref=e4] [cursor=pointer]:
+      - /url: "#start-of-content"
+    - banner [ref=e6]:
+      - heading "Navigation Menu" [level=2] [ref=e7]
+      - generic [ref=e8]:
+        - link "Homepage" [ref=e10] [cursor=pointer]:
+          - /url: /
+          - img [ref=e11]
+        - generic [ref=e13]:
+          - navigation "Global" [ref=e16]:
+            - list [ref=e17]:
+              - listitem [ref=e18]:
+                - button "Platform" [ref=e20] [cursor=pointer]:
+                  - text: Platform
+                  - img [ref=e21]
+              - listitem [ref=e23]:
+                - button "Solutions" [ref=e25] [cursor=pointer]:
+                  - text: Solutions
+                  - img [ref=e26]
+              - listitem [ref=e28]:
+                - button "Resources" [ref=e30] [cursor=pointer]:
+                  - text: Resources
+                  - img [ref=e31]
+              - listitem [ref=e33]:
+                - button "Open Source" [ref=e35] [cursor=pointer]:
+                  - text: Open Source
+                  - img [ref=e36]
+              - listitem [ref=e38]:
+                - button "Enterprise" [ref=e40] [cursor=pointer]:
+                  - text: Enterprise
+                  - img [ref=e41]
+              - listitem [ref=e43]:
+                - link "Pricing" [ref=e44] [cursor=pointer]:
+                  - /url: https://github.com/pricing
+                  - generic [ref=e45]: Pricing
+          - generic [ref=e46]:
+            - button "Search or jump to…" [ref=e49] [cursor=pointer]:
+              - img [ref=e51]
+            - link "Sign in" [ref=e54] [cursor=pointer]:
+              - /url: /login?return_to=https%3A%2F%2Fgithub.com%2Fdaminow
+            - link "Sign up" [ref=e55] [cursor=pointer]:
+              - /url: /signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E&source=header
+            - button "Appearance settings" [ref=e58] [cursor=pointer]:
+              - img
+  - main [ref=e61]:
+    - generic [ref=e64]:
+      - generic [ref=e65]:
+        - generic:
+          - generic:
+            - generic:
+              - img "@daminow"
+            - generic:
+              - strong: daminow
+              - generic:
+                - generic:
+                  - link "Follow":
+                    - /url: /login?return_to=https%3A%2F%2Fgithub.com%2Fdaminow
+      - navigation "User profile" [ref=e68]:
+        - link "Overview" [ref=e69] [cursor=pointer]:
+          - /url: /daminow
+          - img [ref=e70]
+          - text: Overview
+        - link "Repositories 6" [ref=e72] [cursor=pointer]:
+          - /url: /daminow?tab=repositories
+          - img [ref=e73]
+          - text: Repositories
+          - generic "6" [ref=e75]
+        - link "Projects" [ref=e76] [cursor=pointer]:
+          - /url: /daminow?tab=projects
+          - img [ref=e77]
+          - text: Projects
+        - link "Packages" [ref=e79] [cursor=pointer]:
+          - /url: /daminow?tab=packages
+          - img [ref=e80]
+          - text: Packages
+        - link "Stars 1" [ref=e82] [cursor=pointer]:
+          - /url: /daminow?tab=stars
+          - img [ref=e83]
+          - text: Stars
+          - generic "1" [ref=e85]
+    - generic [ref=e87]:
+      - generic [ref=e89]:
+        - generic:
+          - generic:
+            - generic:
+              - img "@daminow"
+            - generic:
+              - generic:
+                - strong: daminow
+            - generic:
+              - generic:
+                - generic:
+                  - link "Follow":
+                    - /url: /login?return_to=https%3A%2F%2Fgithub.com%2Fdaminow
+        - generic [ref=e90]:
+          - generic [ref=e91]:
+            - link "View daminow's full-sized avatar" [ref=e93] [cursor=pointer]:
+              - /url: https://avatars.githubusercontent.com/u/155220892?v=4
+              - img "View daminow's full-sized avatar" [ref=e94]
+            - heading "Timur Daminov daminow" [level=1] [ref=e96]:
+              - generic [ref=e97]: Timur Daminov
+              - generic [ref=e98]: daminow
+          - generic [ref=e99]:
+            - link "Follow" [ref=e106] [cursor=pointer]:
+              - /url: /login?return_to=https%3A%2F%2Fgithub.com%2Fdaminow
+            - list [ref=e108]:
+              - listitem [ref=e109]:
+                - img [ref=e110]
+                - link "https://daminov.net" [ref=e112] [cursor=pointer]:
+                  - /url: https://daminov.net
+              - listitem [ref=e113]:
+                - img [ref=e114]
+                - link "https://t.me/@tim_daminov" [ref=e116] [cursor=pointer]:
+                  - /url: https://t.me/@tim_daminov
+              - listitem [ref=e117]:
+                - img "LinkedIn" [ref=e118]
+                - link "in/daminow" [ref=e121] [cursor=pointer]:
+                  - /url: https://linkedin.com/in/daminow
+          - generic [ref=e122]:
+            - heading "Achievements" [level=2] [ref=e123]:
+              - link "Achievements" [ref=e124] [cursor=pointer]:
+                - /url: /daminow?tab=achievements
+            - generic [ref=e125]:
+              - 'link "Achievement: YOLO" [ref=e126] [cursor=pointer]':
+                - /url: /daminow?achievement=yolo&tab=achievements
+                - 'img "Achievement: YOLO" [ref=e127]'
+              - 'link "Achievement: Quickdraw" [ref=e128] [cursor=pointer]':
+                - /url: /daminow?achievement=quickdraw&tab=achievements
+                - 'img "Achievement: Quickdraw" [ref=e129]'
+              - 'link "Achievement: Pull Shark x2" [ref=e130] [cursor=pointer]':
+                - /url: /daminow?achievement=pull-shark&tab=achievements
+                - 'img "Achievement: Pull Shark" [ref=e131]'
+                - generic [ref=e132]: x2
+          - generic [ref=e133]:
+            - heading "Highlights" [level=2] [ref=e134]
+            - list [ref=e135]:
+              - listitem [ref=e136]:
+                - img [ref=e137]
+                - 'generic "Label: Pro" [ref=e139]': Pro
+          - button "Block or Report" [ref=e141] [cursor=pointer]:
+            - generic [ref=e143]: Block or Report
+      - generic [ref=e146]:
+        - generic [ref=e148]:
+          - heading "Pinned Loading" [level=2] [ref=e149]:
+            - text: Pinned
+            - generic [ref=e150]: Loading
+            - status
+          - list [ref=e151]:
+            - listitem [ref=e152]:
+              - generic [ref=e154]:
+                - generic [ref=e156]:
+                  - img [ref=e157]
+                  - link "daminow" [ref=e160] [cursor=pointer]:
+                    - /url: /daminow/daminow
+                  - text: Public
+                - paragraph [ref=e161]: GitHub Profile
+                - paragraph
+        - generic [ref=e162]:
+          - generic [ref=e164]:
+            - heading "46 contributions in the last year" [level=2] [ref=e165]
+            - link "Skip to contributions year list" [ref=e166] [cursor=pointer]:
+              - /url: "#year-link-2026"
+            - generic [ref=e168]:
+              - grid "Contribution Graph" [ref=e170]:
+                - caption [ref=e171]: Contribution Graph
+                - rowgroup [ref=e172]:
+                  - row "Day of Week April May June July August September October November December January February March April" [ref=e173]:
+                    - gridcell "Day of Week" [ref=e174]:
+                      - generic [ref=e175]: Day of Week
+                    - gridcell "April" [ref=e176]:
+                      - generic [ref=e177]: April
+                      - generic [ref=e178]: Apr
+                    - gridcell "May" [ref=e179]:
+                      - generic [ref=e180]: May
+                      - generic [ref=e181]: May
+                    - gridcell "June" [ref=e182]:
+                      - generic [ref=e183]: June
+                      - generic [ref=e184]: Jun
+                    - gridcell "July" [ref=e185]:
+                      - generic [ref=e186]: July
+                      - generic [ref=e187]: Jul
+                    - gridcell "August" [ref=e188]:
+                      - generic [ref=e189]: August
+                      - generic [ref=e190]: Aug
+                    - gridcell "September" [ref=e191]:
+                      - generic [ref=e192]: September
+                      - generic [ref=e193]: Sep
+                    - gridcell "October" [ref=e194]:
+                      - generic [ref=e195]: October
+                      - generic [ref=e196]: Oct
+                    - gridcell "November" [ref=e197]:
+                      - generic [ref=e198]: November
+                      - generic [ref=e199]: Nov
+                    - gridcell "December" [ref=e200]:
+                      - generic [ref=e201]: December
+                      - generic [ref=e202]: Dec
+                    - gridcell "January" [ref=e203]:
+                      - generic [ref=e204]: January
+                      - generic [ref=e205]: Jan
+                    - gridcell "February" [ref=e206]:
+                      - generic [ref=e207]: February
+                      - generic [ref=e208]: Feb
+                    - gridcell "March" [ref=e209]:
+                      - generic [ref=e210]: March
+                      - generic [ref=e211]: Mar
+                    - gridcell "April" [ref=e212]:
+                      - generic [ref=e213]: April
+                      - generic [ref=e214]: Apr
+                - rowgroup [ref=e215]:
+                  - row [ref=e216]:
+                    - gridcell "Sunday" [ref=e217]:
+                      - generic [ref=e218]: Sunday
+                      - generic [ref=e219]: Sun
+                    - gridcell "No contributions on April 13th." [ref=e220]
+                    - gridcell "No contributions on April 20th." [ref=e221]
+                    - gridcell "No contributions on April 27th." [ref=e222]
+                    - gridcell "No contributions on May 4th." [ref=e223]
+                    - gridcell "No contributions on May 11th." [ref=e224]
+                    - gridcell "No contributions on May 18th." [ref=e225]
+                    - gridcell "No contributions on May 25th." [ref=e226]
+                    - gridcell "No contributions on June 1st." [ref=e227]
+                    - gridcell "No contributions on June 8th." [ref=e228]
+                    - gridcell "No contributions on June 15th." [ref=e229]
+                    - gridcell "4 contributions on June 22nd." [ref=e230]
+                    - gridcell "2 contributions on June 29th." [ref=e231]
+                    - gridcell "No contributions on July 6th." [ref=e232]
+                    - gridcell "No contributions on July 13th." [ref=e233]
+                    - gridcell "No contributions on July 20th." [ref=e234]
+                    - gridcell "No contributions on July 27th." [ref=e235]
+                    - gridcell "No contributions on August 3rd." [ref=e236]
+                    - gridcell "No contributions on August 10th." [ref=e237]
+                    - gridcell "No contributions on August 17th." [ref=e238]
+                    - gridcell "No contributions on August 24th." [ref=e239]
+                    - gridcell "No contributions on August 31st." [ref=e240]
+                    - gridcell "No contributions on September 7th." [ref=e241]
+                    - gridcell "No contributions on September 14th." [ref=e242]
+                    - gridcell "No contributions on September 21st." [ref=e243]
+                    - gridcell "No contributions on September 28th." [ref=e244]
+                    - gridcell "No contributions on October 5th." [ref=e245]
+                    - gridcell "No contributions on October 12th." [ref=e246]
+                    - gridcell "No contributions on October 19th." [ref=e247]
+                    - gridcell "No contributions on October 26th." [ref=e248]
+                    - gridcell "No contributions on November 2nd." [ref=e249]
+                    - gridcell "No contributions on November 9th." [ref=e250]
+                    - gridcell "No contributions on November 16th." [ref=e251]
+                    - gridcell "No contributions on November 23rd." [ref=e252]
+                    - gridcell "No contributions on November 30th." [ref=e253]
+                    - gridcell "No contributions on December 7th." [ref=e254]
+                    - gridcell "No contributions on December 14th." [ref=e255]
+                    - gridcell "No contributions on December 21st." [ref=e256]
+                    - gridcell "No contributions on December 28th." [ref=e257]
+                    - gridcell "No contributions on January 4th." [ref=e258]
+                    - gridcell "No contributions on January 11th." [ref=e259]
+                    - gridcell "No contributions on January 18th." [ref=e260]
+                    - gridcell "No contributions on January 25th." [ref=e261]
+                    - gridcell "No contributions on February 1st." [ref=e262]
+                    - gridcell "No contributions on February 8th." [ref=e263]
+                    - gridcell "No contributions on February 15th." [ref=e264]
+                    - gridcell "No contributions on February 22nd." [ref=e265]
+                    - gridcell "No contributions on March 1st." [ref=e266]
+                    - gridcell "No contributions on March 8th." [ref=e267]
+                    - gridcell "3 contributions on March 15th." [ref=e268]
+                    - gridcell "No contributions on March 22nd." [ref=e269]
+                    - gridcell "No contributions on March 29th." [ref=e270]
+                    - gridcell "No contributions on April 5th." [ref=e271]
+                    - gridcell "1 contribution on April 12th." [ref=e272]
+                  - row [ref=e273]:
+                    - gridcell "Monday" [ref=e274]:
+                      - generic [ref=e275]: Monday
+                      - generic [ref=e276]: Mon
+                    - gridcell "No contributions on April 14th." [ref=e277]
+                    - gridcell "No contributions on April 21st." [ref=e278]
+                    - gridcell "No contributions on April 28th." [ref=e279]
+                    - gridcell "No contributions on May 5th." [ref=e280]
+                    - gridcell "No contributions on May 12th." [ref=e281]
+                    - gridcell "No contributions on May 19th." [ref=e282]
+                    - gridcell "No contributions on May 26th." [ref=e283]
+                    - gridcell "No contributions on June 2nd." [ref=e284]
+                    - gridcell "No contributions on June 9th." [ref=e285]
+                    - gridcell "No contributions on June 16th." [ref=e286]
+                    - gridcell "No contributions on June 23rd." [ref=e287]
+                    - gridcell "No contributions on June 30th." [ref=e288]
+                    - gridcell "No contributions on July 7th." [ref=e289]
+                    - gridcell "No contributions on July 14th." [ref=e290]
+                    - gridcell "No contributions on July 21st." [ref=e291]
+                    - gridcell "No contributions on July 28th." [ref=e292]
+                    - gridcell "No contributions on August 4th." [ref=e293]
+                    - gridcell "No contributions on August 11th." [ref=e294]
+                    - gridcell "No contributions on August 18th." [ref=e295]
+                    - gridcell "No contributions on August 25th." [ref=e296]
+                    - gridcell "No contributions on September 1st." [ref=e297]
+                    - gridcell "No contributions on September 8th." [ref=e298]
+                    - gridcell "No contributions on September 15th." [ref=e299]
+                    - gridcell "No contributions on September 22nd." [ref=e300]
+                    - gridcell "No contributions on September 29th." [ref=e301]
+                    - gridcell "No contributions on October 6th." [ref=e302]
+                    - gridcell "No contributions on October 13th." [ref=e303]
+                    - gridcell "No contributions on October 20th." [ref=e304]
+                    - gridcell "No contributions on October 27th." [ref=e305]
+                    - gridcell "No contributions on November 3rd." [ref=e306]
+                    - gridcell "No contributions on November 10th." [ref=e307]
+                    - gridcell "No contributions on November 17th." [ref=e308]
+                    - gridcell "No contributions on November 24th." [ref=e309]
+                    - gridcell "No contributions on December 1st." [ref=e310]
+                    - gridcell "No contributions on December 8th." [ref=e311]
+                    - gridcell "No contributions on December 15th." [ref=e312]
+                    - gridcell "No contributions on December 22nd." [ref=e313]
+                    - gridcell "No contributions on December 29th." [ref=e314]
+                    - gridcell "No contributions on January 5th." [ref=e315]
+                    - gridcell "No contributions on January 12th." [ref=e316]
+                    - gridcell "No contributions on January 19th." [ref=e317]
+                    - gridcell "No contributions on January 26th." [ref=e318]
+                    - gridcell "No contributions on February 2nd." [ref=e319]
+                    - gridcell "No contributions on February 9th." [ref=e320]
+                    - gridcell "No contributions on February 16th." [ref=e321]
+                    - gridcell "No contributions on February 23rd." [ref=e322]
+                    - gridcell "No contributions on March 2nd." [ref=e323]
+                    - gridcell "No contributions on March 9th." [ref=e324]
+                    - gridcell "No contributions on March 16th." [ref=e325]
+                    - gridcell "No contributions on March 23rd." [ref=e326]
+                    - gridcell "No contributions on March 30th." [ref=e327]
+                    - gridcell "No contributions on April 6th." [ref=e328]
+                    - gridcell [ref=e329]
+                  - row [ref=e330]:
+                    - gridcell "Tuesday" [ref=e331]:
+                      - generic [ref=e332]: Tuesday
+                      - generic [ref=e333]: Tue
+                    - gridcell "No contributions on April 15th." [ref=e334]
+                    - gridcell "No contributions on April 22nd." [ref=e335]
+                    - gridcell "No contributions on April 29th." [ref=e336]
+                    - gridcell "No contributions on May 6th." [ref=e337]
+                    - gridcell "No contributions on May 13th." [ref=e338]
+                    - gridcell "No contributions on May 20th." [ref=e339]
+                    - gridcell "No contributions on May 27th." [ref=e340]
+                    - gridcell "No contributions on June 3rd." [ref=e341]
+                    - gridcell "No contributions on June 10th." [ref=e342]
+                    - gridcell "No contributions on June 17th." [ref=e343]
+                    - gridcell "No contributions on June 24th." [ref=e344]
+                    - gridcell "No contributions on July 1st." [ref=e345]
+                    - gridcell "No contributions on July 8th." [ref=e346]
+                    - gridcell "No contributions on July 15th." [ref=e347]
+                    - gridcell "No contributions on July 22nd." [ref=e348]
+                    - gridcell "No contributions on July 29th." [ref=e349]
+                    - gridcell "No contributions on August 5th." [ref=e350]
+                    - gridcell "No contributions on August 12th." [ref=e351]
+                    - gridcell "No contributions on August 19th." [ref=e352]
+                    - gridcell "No contributions on August 26th." [ref=e353]
+                    - gridcell "No contributions on September 2nd." [ref=e354]
+                    - gridcell "No contributions on September 9th." [ref=e355]
+                    - gridcell "No contributions on September 16th." [ref=e356]
+                    - gridcell "No contributions on September 23rd." [ref=e357]
+                    - gridcell "No contributions on September 30th." [ref=e358]
+                    - gridcell "No contributions on October 7th." [ref=e359]
+                    - gridcell "No contributions on October 14th." [ref=e360]
+                    - gridcell "No contributions on October 21st." [ref=e361]
+                    - gridcell "No contributions on October 28th." [ref=e362]
+                    - gridcell "No contributions on November 4th." [ref=e363]
+                    - gridcell "No contributions on November 11th." [ref=e364]
+                    - gridcell "No contributions on November 18th." [ref=e365]
+                    - gridcell "No contributions on November 25th." [ref=e366]
+                    - gridcell "No contributions on December 2nd." [ref=e367]
+                    - gridcell "No contributions on December 9th." [ref=e368]
+                    - gridcell "No contributions on December 16th." [ref=e369]
+                    - gridcell "No contributions on December 23rd." [ref=e370]
+                    - gridcell "No contributions on December 30th." [ref=e371]
+                    - gridcell "No contributions on January 6th." [ref=e372]
+                    - gridcell "No contributions on January 13th." [ref=e373]
+                    - gridcell "No contributions on January 20th." [ref=e374]
+                    - gridcell "No contributions on January 27th." [ref=e375]
+                    - gridcell "No contributions on February 3rd." [ref=e376]
+                    - gridcell "No contributions on February 10th." [ref=e377]
+                    - gridcell "No contributions on February 17th." [ref=e378]
+                    - gridcell "No contributions on February 24th." [ref=e379]
+                    - gridcell "No contributions on March 3rd." [ref=e380]
+                    - gridcell "No contributions on March 10th." [ref=e381]
+                    - gridcell "No contributions on March 17th." [ref=e382]
+                    - gridcell "No contributions on March 24th." [ref=e383]
+                    - gridcell "No contributions on March 31st." [ref=e384]
+                    - gridcell "15 contributions on April 7th." [ref=e385]
+                    - gridcell [ref=e386]
+                  - row [ref=e387]:
+                    - gridcell "Wednesday" [ref=e388]:
+                      - generic [ref=e389]: Wednesday
+                      - generic [ref=e390]: Wed
+                    - gridcell "No contributions on April 16th." [ref=e391]
+                    - gridcell "No contributions on April 23rd." [ref=e392]
+                    - gridcell "No contributions on April 30th." [ref=e393]
+                    - gridcell "No contributions on May 7th." [ref=e394]
+                    - gridcell "No contributions on May 14th." [ref=e395]
+                    - gridcell "No contributions on May 21st." [ref=e396]
+                    - gridcell "No contributions on May 28th." [ref=e397]
+                    - gridcell "No contributions on June 4th." [ref=e398]
+                    - gridcell "No contributions on June 11th." [ref=e399]
+                    - gridcell "No contributions on June 18th." [ref=e400]
+                    - gridcell "No contributions on June 25th." [ref=e401]
+                    - gridcell "No contributions on July 2nd." [ref=e402]
+                    - gridcell "No contributions on July 9th." [ref=e403]
+                    - gridcell "No contributions on July 16th." [ref=e404]
+                    - gridcell "No contributions on July 23rd." [ref=e405]
+                    - gridcell "No contributions on July 30th." [ref=e406]
+                    - gridcell "No contributions on August 6th." [ref=e407]
+                    - gridcell "No contributions on August 13th." [ref=e408]
+                    - gridcell "No contributions on August 20th." [ref=e409]
+                    - gridcell "No contributions on August 27th." [ref=e410]
+                    - gridcell "No contributions on September 3rd." [ref=e411]
+                    - gridcell "No contributions on September 10th." [ref=e412]
+                    - gridcell "No contributions on September 17th." [ref=e413]
+                    - gridcell "No contributions on September 24th." [ref=e414]
+                    - gridcell "No contributions on October 1st." [ref=e415]
+                    - gridcell "No contributions on October 8th." [ref=e416]
+                    - gridcell "No contributions on October 15th." [ref=e417]
+                    - gridcell "No contributions on October 22nd." [ref=e418]
+                    - gridcell "No contributions on October 29th." [ref=e419]
+                    - gridcell "No contributions on November 5th." [ref=e420]
+                    - gridcell "No contributions on November 12th." [ref=e421]
+                    - gridcell "No contributions on November 19th." [ref=e422]
+                    - gridcell "No contributions on November 26th." [ref=e423]
+                    - gridcell "No contributions on December 3rd." [ref=e424]
+                    - gridcell "No contributions on December 10th." [ref=e425]
+                    - gridcell "No contributions on December 17th." [ref=e426]
+                    - gridcell "No contributions on December 24th." [ref=e427]
+                    - gridcell "No contributions on December 31st." [ref=e428]
+                    - gridcell "No contributions on January 7th." [ref=e429]
+                    - gridcell "No contributions on January 14th." [ref=e430]
+                    - gridcell "No contributions on January 21st." [ref=e431]
+                    - gridcell "No contributions on January 28th." [ref=e432]
+                    - gridcell "No contributions on February 4th." [ref=e433]
+                    - gridcell "No contributions on February 11th." [ref=e434]
+                    - gridcell "No contributions on February 18th." [ref=e435]
+                    - gridcell "No contributions on February 25th." [ref=e436]
+                    - gridcell "No contributions on March 4th." [ref=e437]
+                    - gridcell "No contributions on March 11th." [ref=e438]
+                    - gridcell "No contributions on March 18th." [ref=e439]
+                    - gridcell "No contributions on March 25th." [ref=e440]
+                    - gridcell "No contributions on April 1st." [ref=e441]
+                    - gridcell "No contributions on April 8th." [ref=e442]
+                    - gridcell [ref=e443]
+                  - row [ref=e444]:
+                    - gridcell "Thursday" [ref=e445]:
+                      - generic [ref=e446]: Thursday
+                      - generic [ref=e447]: Thu
+                    - gridcell "No contributions on April 17th." [ref=e448]
+                    - gridcell "No contributions on April 24th." [ref=e449]
+                    - gridcell "No contributions on May 1st." [ref=e450]
+                    - gridcell "No contributions on May 8th." [ref=e451]
+                    - gridcell "No contributions on May 15th." [ref=e452]
+                    - gridcell "No contributions on May 22nd." [ref=e453]
+                    - gridcell "No contributions on May 29th." [ref=e454]
+                    - gridcell "No contributions on June 5th." [ref=e455]
+                    - gridcell "No contributions on June 12th." [ref=e456]
+                    - gridcell "No contributions on June 19th." [ref=e457]
+                    - gridcell "No contributions on June 26th." [ref=e458]
+                    - gridcell "No contributions on July 3rd." [ref=e459]
+                    - gridcell "No contributions on July 10th." [ref=e460]
+                    - gridcell "No contributions on July 17th." [ref=e461]
+                    - gridcell "No contributions on July 24th." [ref=e462]
+                    - gridcell "No contributions on July 31st." [ref=e463]
+                    - gridcell "No contributions on August 7th." [ref=e464]
+                    - gridcell "No contributions on August 14th." [ref=e465]
+                    - gridcell "No contributions on August 21st." [ref=e466]
+                    - gridcell "14 contributions on August 28th." [ref=e467]
+                    - gridcell "No contributions on September 4th." [ref=e468]
+                    - gridcell "No contributions on September 11th." [ref=e469]
+                    - gridcell "No contributions on September 18th." [ref=e470]
+                    - gridcell "No contributions on September 25th." [ref=e471]
+                    - gridcell "No contributions on October 2nd." [ref=e472]
+                    - gridcell "No contributions on October 9th." [ref=e473]
+                    - gridcell "No contributions on October 16th." [ref=e474]
+                    - gridcell "No contributions on October 23rd." [ref=e475]
+                    - gridcell "No contributions on October 30th." [ref=e476]
+                    - gridcell "No contributions on November 6th." [ref=e477]
+                    - gridcell "No contributions on November 13th." [ref=e478]
+                    - gridcell "No contributions on November 20th." [ref=e479]
+                    - gridcell "No contributions on November 27th." [ref=e480]
+                    - gridcell "No contributions on December 4th." [ref=e481]
+                    - gridcell "No contributions on December 11th." [ref=e482]
+                    - gridcell "No contributions on December 18th." [ref=e483]
+                    - gridcell "No contributions on December 25th." [ref=e484]
+                    - gridcell "No contributions on January 1st." [ref=e485]
+                    - gridcell "No contributions on January 8th." [ref=e486]
+                    - gridcell "No contributions on January 15th." [ref=e487]
+                    - gridcell "No contributions on January 22nd." [ref=e488]
+                    - gridcell "No contributions on January 29th." [ref=e489]
+                    - gridcell "No contributions on February 5th." [ref=e490]
+                    - gridcell "No contributions on February 12th." [ref=e491]
+                    - gridcell "No contributions on February 19th." [ref=e492]
+                    - gridcell "No contributions on February 26th." [ref=e493]
+                    - gridcell "No contributions on March 5th." [ref=e494]
+                    - gridcell "No contributions on March 12th." [ref=e495]
+                    - gridcell "No contributions on March 19th." [ref=e496]
+                    - gridcell "No contributions on March 26th." [ref=e497]
+                    - gridcell "No contributions on April 2nd." [ref=e498]
+                    - gridcell "No contributions on April 9th." [ref=e499]
+                    - gridcell [ref=e500]
+                  - row [ref=e501]:
+                    - gridcell "Friday" [ref=e502]:
+                      - generic [ref=e503]: Friday
+                      - generic [ref=e504]: Fri
+                    - gridcell "No contributions on April 18th." [ref=e505]
+                    - gridcell "No contributions on April 25th." [ref=e506]
+                    - gridcell "No contributions on May 2nd." [ref=e507]
+                    - gridcell "No contributions on May 9th." [ref=e508]
+                    - gridcell "No contributions on May 16th." [ref=e509]
+                    - gridcell "No contributions on May 23rd." [ref=e510]
+                    - gridcell "No contributions on May 30th." [ref=e511]
+                    - gridcell "No contributions on June 6th." [ref=e512]
+                    - gridcell "No contributions on June 13th." [ref=e513]
+                    - gridcell "No contributions on June 20th." [ref=e514]
+                    - gridcell "No contributions on June 27th." [ref=e515]
+                    - gridcell "No contributions on July 4th." [ref=e516]
+                    - gridcell "No contributions on July 11th." [ref=e517]
+                    - gridcell "No contributions on July 18th." [ref=e518]
+                    - gridcell "No contributions on July 25th." [ref=e519]
+                    - gridcell "No contributions on August 1st." [ref=e520]
+                    - gridcell "No contributions on August 8th." [ref=e521]
+                    - gridcell "No contributions on August 15th." [ref=e522]
+                    - gridcell "No contributions on August 22nd." [ref=e523]
+                    - gridcell "5 contributions on August 29th." [ref=e524]
+                    - gridcell "No contributions on September 5th." [ref=e525]
+                    - gridcell "No contributions on September 12th." [ref=e526]
+                    - gridcell "No contributions on September 19th." [ref=e527]
+                    - gridcell "No contributions on September 26th." [ref=e528]
+                    - gridcell "No contributions on October 3rd." [ref=e529]
+                    - gridcell "No contributions on October 10th." [ref=e530]
+                    - gridcell "No contributions on October 17th." [ref=e531]
+                    - gridcell "No contributions on October 24th." [ref=e532]
+                    - gridcell "No contributions on October 31st." [ref=e533]
+                    - gridcell "No contributions on November 7th." [ref=e534]
+                    - gridcell "No contributions on November 14th." [ref=e535]
+                    - gridcell "No contributions on November 21st." [ref=e536]
+                    - gridcell "No contributions on November 28th." [ref=e537]
+                    - gridcell "No contributions on December 5th." [ref=e538]
+                    - gridcell "No contributions on December 12th." [ref=e539]
+                    - gridcell "No contributions on December 19th." [ref=e540]
+                    - gridcell "No contributions on December 26th." [ref=e541]
+                    - gridcell "No contributions on January 2nd." [ref=e542]
+                    - gridcell "No contributions on January 9th." [ref=e543]
+                    - gridcell "No contributions on January 16th." [ref=e544]
+                    - gridcell "No contributions on January 23rd." [ref=e545]
+                    - gridcell "No contributions on January 30th." [ref=e546]
+                    - gridcell "No contributions on February 6th." [ref=e547]
+                    - gridcell "No contributions on February 13th." [ref=e548]
+                    - gridcell "No contributions on February 20th." [ref=e549]
+                    - gridcell "No contributions on February 27th." [ref=e550]
+                    - gridcell "No contributions on March 6th." [ref=e551]
+                    - gridcell "No contributions on March 13th." [ref=e552]
+                    - gridcell "2 contributions on March 20th." [ref=e553]
+                    - gridcell "No contributions on March 27th." [ref=e554]
+                    - gridcell "No contributions on April 3rd." [ref=e555]
+                    - gridcell "No contributions on April 10th." [ref=e556]
+                    - gridcell [ref=e557]
+                  - row [ref=e558]:
+                    - gridcell "Saturday" [ref=e559]:
+                      - generic [ref=e560]: Saturday
+                      - generic [ref=e561]: Sat
+                    - gridcell "No contributions on April 19th." [ref=e562]
+                    - gridcell "No contributions on April 26th." [ref=e563]
+                    - gridcell "No contributions on May 3rd." [ref=e564]
+                    - gridcell "No contributions on May 10th." [ref=e565]
+                    - gridcell "No contributions on May 17th." [ref=e566]
+                    - gridcell "No contributions on May 24th." [ref=e567]
+                    - gridcell "No contributions on May 31st." [ref=e568]
+                    - gridcell "No contributions on June 7th." [ref=e569]
+                    - gridcell "No contributions on June 14th." [ref=e570]
+                    - gridcell "No contributions on June 21st." [ref=e571]
+                    - gridcell "No contributions on June 28th." [ref=e572]
+                    - gridcell "No contributions on July 5th." [ref=e573]
+                    - gridcell "No contributions on July 12th." [ref=e574]
+                    - gridcell "No contributions on July 19th." [ref=e575]
+                    - gridcell "No contributions on July 26th." [ref=e576]
+                    - gridcell "No contributions on August 2nd." [ref=e577]
+                    - gridcell "No contributions on August 9th." [ref=e578]
+                    - gridcell "No contributions on August 16th." [ref=e579]
+                    - gridcell "No contributions on August 23rd." [ref=e580]
+                    - gridcell "No contributions on August 30th." [ref=e581]
+                    - gridcell "No contributions on September 6th." [ref=e582]
+                    - gridcell "No contributions on September 13th." [ref=e583]
+                    - gridcell "No contributions on September 20th." [ref=e584]
+                    - gridcell "No contributions on September 27th." [ref=e585]
+                    - gridcell "No contributions on October 4th." [ref=e586]
+                    - gridcell "No contributions on October 11th." [ref=e587]
+                    - gridcell "No contributions on October 18th." [ref=e588]
+                    - gridcell "No contributions on October 25th." [ref=e589]
+                    - gridcell "No contributions on November 1st." [ref=e590]
+                    - gridcell "No contributions on November 8th." [ref=e591]
+                    - gridcell "No contributions on November 15th." [ref=e592]
+                    - gridcell "No contributions on November 22nd." [ref=e593]
+                    - gridcell "No contributions on November 29th." [ref=e594]
+                    - gridcell "No contributions on December 6th." [ref=e595]
+                    - gridcell "No contributions on December 13th." [ref=e596]
+                    - gridcell "No contributions on December 20th." [ref=e597]
+                    - gridcell "No contributions on December 27th." [ref=e598]
+                    - gridcell "No contributions on January 3rd." [ref=e599]
+                    - gridcell "No contributions on January 10th." [ref=e600]
+                    - gridcell "No contributions on January 17th." [ref=e601]
+                    - gridcell "No contributions on January 24th." [ref=e602]
+                    - gridcell "No contributions on January 31st." [ref=e603]
+                    - gridcell "No contributions on February 7th." [ref=e604]
+                    - gridcell "No contributions on February 14th." [ref=e605]
+                    - gridcell "No contributions on February 21st." [ref=e606]
+                    - gridcell "No contributions on February 28th." [ref=e607]
+                    - gridcell "No contributions on March 7th." [ref=e608]
+                    - gridcell "No contributions on March 14th." [ref=e609]
+                    - gridcell "No contributions on March 21st." [ref=e610]
+                    - gridcell "No contributions on March 28th." [ref=e611]
+                    - gridcell "No contributions on April 4th." [ref=e612]
+                    - gridcell "No contributions on April 11th." [ref=e613]
+                    - gridcell [ref=e614]
+              - generic [ref=e615]:
+                - link "Learn how we count contributions" [ref=e617] [cursor=pointer]:
+                  - /url: https://docs.github.com/articles/why-are-my-contributions-not-showing-up-on-my-profile
+                - generic [ref=e618]:
+                  - generic [ref=e619]: Less
+                  - generic [ref=e621]: No contributions.
+                  - generic [ref=e623]: Low contributions.
+                  - generic [ref=e625]: Medium-low contributions.
+                  - generic [ref=e627]: Medium-high contributions.
+                  - generic [ref=e629]: High contributions.
+                  - generic [ref=e630]: More
+          - generic [ref=e631]:
+            - list [ref=e633]:
+              - listitem [ref=e634]:
+                - link "Contribution activity in 2026" [ref=e635] [cursor=pointer]:
+                  - /url: /daminow?tab=overview&from=2026-04-01&to=2026-04-12
+                  - text: "2026"
+              - listitem [ref=e636]:
+                - link "Contribution activity in 2025" [ref=e637] [cursor=pointer]:
+                  - /url: /daminow?tab=overview&from=2025-12-01&to=2025-12-31
+                  - text: "2025"
+              - listitem [ref=e638]:
+                - link "Contribution activity in 2024" [ref=e639] [cursor=pointer]:
+                  - /url: /daminow?tab=overview&from=2024-12-01&to=2024-12-31
+                  - text: "2024"
+              - listitem [ref=e640]:
+                - link "Contribution activity in 2023" [ref=e641] [cursor=pointer]:
+                  - /url: /daminow?tab=overview&from=2023-12-01&to=2023-12-31
+                  - text: "2023"
+            - heading "Contribution activity" [level=2] [ref=e642]
+            - generic [ref=e644]:
+              - heading "April 2026" [level=3] [ref=e645]:
+                - generic [ref=e646]: April 2026
+              - generic [ref=e647]:
+                - img [ref=e649]
+                - group [ref=e653]:
+                  - button "Created 13 commits in 3 repositories" [expanded] [ref=e654] [cursor=pointer]:
+                    - text: Created 13 commits in 3 repositories
+                    - img [ref=e657]
+                  - list [ref=e660]:
+                    - listitem [ref=e661]:
+                      - generic [ref=e662]:
+                        - link "daminow/myflaskapp" [ref=e663] [cursor=pointer]:
+                          - /url: /daminow/myflaskapp
+                        - link "8 commits" [ref=e664] [cursor=pointer]:
+                          - /url: /daminow/myflaskapp/commits?author=daminow&since=2026-04-01&until=2026-04-13
+                      - img "62% of commits in April were made to daminow/myflaskapp" [ref=e666]
+                    - listitem [ref=e668]:
+                      - generic [ref=e669]:
+                        - link "daminow/firstgitproject" [ref=e670] [cursor=pointer]:
+                          - /url: /daminow/firstgitproject
+                        - link "4 commits" [ref=e671] [cursor=pointer]:
+                          - /url: /daminow/firstgitproject/commits?author=daminow&since=2026-04-01&until=2026-04-13
+                      - img "31% of commits in April were made to daminow/firstgitproject" [ref=e673]
+                    - listitem [ref=e675]:
+                      - generic [ref=e676]:
+                        - link "daminow/daminow" [ref=e677] [cursor=pointer]:
+                          - /url: /daminow/daminow
+                        - link "1 commit" [ref=e678] [cursor=pointer]:
+                          - /url: /daminow/daminow/commits?author=daminow&since=2026-04-01&until=2026-04-13
+                      - img "8% of commits in April were made to daminow/daminow" [ref=e680]
+              - generic [ref=e682]:
+                - img [ref=e684]
+                - group [ref=e688]:
+                  - button "Created 2 repositories" [expanded] [ref=e689] [cursor=pointer]:
+                    - generic [ref=e690]: Created 2 repositories
+                    - img [ref=e693]
+                  - list [ref=e696]:
+                    - listitem [ref=e697]:
+                      - generic [ref=e699]:
+                        - img [ref=e700]
+                        - link "daminow/myflaskapp" [ref=e702] [cursor=pointer]:
+                          - /url: /daminow/myflaskapp
+                      - generic [ref=e704]: Python
+                      - generic [ref=e706]:
+                        - generic [ref=e707]: This contribution was made on Apr 7
+                        - time [ref=e708]: Apr 7
+                    - listitem [ref=e709]:
+                      - generic [ref=e711]:
+                        - img [ref=e712]
+                        - link "daminow/firstgitproject" [ref=e714] [cursor=pointer]:
+                          - /url: /daminow/firstgitproject
+                      - generic [ref=e716]: Dockerfile
+                      - generic [ref=e718]:
+                        - generic [ref=e719]: This contribution was made on Apr 7
+                        - time [ref=e720]: Apr 7
+              - generic [ref=e721]:
+                - img [ref=e723]
+                - group [ref=e727]:
+                  - button "Opened 1 pull request in 1 repository" [expanded] [ref=e728] [cursor=pointer]:
+                    - generic [ref=e729]: Opened 1 pull request in 1 repository
+                    - img [ref=e732]
+                  - group [ref=e736]:
+                    - button "daminow/firstgitproject 1 merged" [expanded] [ref=e737] [cursor=pointer]:
+                      - generic [ref=e738]:
+                        - generic [ref=e739]: daminow/firstgitproject
+                        - generic [ref=e740]:
+                          - generic [ref=e741]: "1"
+                          - text: merged
+                        - img [ref=e744]
+                    - list [ref=e747]:
+                      - listitem [ref=e748]:
+                        - generic [ref=e750]:
+                          - img [ref=e751]
+                          - link "trigger pipeline" [ref=e753] [cursor=pointer]:
+                            - /url: /daminow/firstgitproject/pull/1
+                        - generic [ref=e754]:
+                          - generic [ref=e755]: This contribution was made on Apr 7
+                          - time [ref=e756]: Apr 7
+            - generic [ref=e757]:
+              - generic [ref=e758]: Loading
+              - button "Show more activity" [ref=e759] [cursor=pointer]
+  - contentinfo [ref=e760]:
+    - heading "Footer" [level=2] [ref=e761]
+    - generic [ref=e762]:
+      - generic [ref=e763]:
+        - link "GitHub Homepage" [ref=e764] [cursor=pointer]:
+          - /url: https://github.com
+          - img [ref=e765]
+        - generic [ref=e767]: © 2026 GitHub, Inc.
+      - navigation "Footer" [ref=e768]:
+        - heading "Footer navigation" [level=3] [ref=e769]
+        - list "Footer navigation" [ref=e770]:
+          - listitem [ref=e771]:
+            - link "Terms" [ref=e772] [cursor=pointer]:
+              - /url: https://docs.github.com/site-policy/github-terms/github-terms-of-service
+          - listitem [ref=e773]:
+            - link "Privacy" [ref=e774] [cursor=pointer]:
+              - /url: https://docs.github.com/site-policy/privacy-policies/github-privacy-statement
+          - listitem [ref=e775]:
+            - link "Security" [ref=e776] [cursor=pointer]:
+              - /url: https://github.com/security
+          - listitem [ref=e777]:
+            - link "Status" [ref=e778] [cursor=pointer]:
+              - /url: https://www.githubstatus.com/
+          - listitem [ref=e779]:
+            - link "Community" [ref=e780] [cursor=pointer]:
+              - /url: https://github.community/
+          - listitem [ref=e781]:
+            - link "Docs" [ref=e782] [cursor=pointer]:
+              - /url: https://docs.github.com/
+          - listitem [ref=e783]:
+            - link "Contact" [ref=e784] [cursor=pointer]:
+              - /url: https://support.github.com?tags=dotcom-footer
+          - listitem [ref=e785]:
+            - button "Manage cookies" [ref=e787] [cursor=pointer]
+          - listitem [ref=e788]:
+            - button "Do not share my personal information" [ref=e790] [cursor=pointer]
